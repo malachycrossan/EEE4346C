@@ -1,0 +1,76 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon Aug 31 15:40:52 2026
+# Process ID: 22548
+# Current directory: C:/Users/ma378458/EEE4346C/project_1-alpha_demo
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14460 C:\Users\ma378458\EEE4346C\project_1-alpha_demo\project_1-alpha_demo.xpr
+# Log file: C:/Users/ma378458/EEE4346C/project_1-alpha_demo/vivado.log
+# Journal file: C:/Users/ma378458/EEE4346C/project_1-alpha_demo\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.xpr
+add_files -norecurse {C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/async_transmitter.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/led_graph.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/losr.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl1.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0_glb.vhd}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+create_ip -name fifo_generator -vendor xilinx.com -library ip -version 13.2 -module_name fifo_buffer -dir c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {fifo_buffer} CONFIG.Input_Data_Width {8} CONFIG.Output_Data_Width {8} CONFIG.Reset_Type {Asynchronous_Reset} CONFIG.Full_Flags_Reset_Value {1} CONFIG.Data_Count {true} CONFIG.Enable_Safety_Circuit {true}] [get_ips fifo_buffer]
+generate_target {instantiation_template} [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci]
+update_compile_order -fileset sources_1
+generate_target all [get_files  c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci]
+catch { config_ip_cache -export [get_ips -all fifo_buffer] }
+export_ip_user_files -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci]
+launch_runs -jobs 12 fifo_buffer_synth_1
+export_simulation -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci] -directory C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files -ipstatic_source_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/modelsim} {questa=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/questa} {riviera=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/riviera} {activehdl=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name fontrom -dir c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {fontrom} CONFIG.Write_Width_A {8} CONFIG.Write_Depth_A {4096} CONFIG.Read_Width_A {8} CONFIG.Enable_A {Always_Enabled} CONFIG.Write_Width_B {8} CONFIG.Read_Width_B {8} CONFIG.Register_PortA_Output_of_Memory_Primitives {false} CONFIG.Load_Init_File {true} CONFIG.Coe_File {C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/fontrom.coe} CONFIG.Fill_Remaining_Memory_Locations {true}] [get_ips fontrom]
+generate_target {instantiation_template} [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci]
+generate_target all [get_files  c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci]
+catch { config_ip_cache -export [get_ips -all fontrom] }
+export_ip_user_files -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci]
+launch_runs -jobs 12 fontrom_synth_1
+export_simulation -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci] -directory C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files -ipstatic_source_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/modelsim} {questa=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/questa} {riviera=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/riviera} {activehdl=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name logorom -dir c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {logorom} CONFIG.Write_Width_A {8} CONFIG.Write_Depth_A {4096} CONFIG.Read_Width_A {8} CONFIG.Write_Width_B {8} CONFIG.Read_Width_B {8} CONFIG.Load_Init_File {true} CONFIG.Coe_File {C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/logorom.coe} CONFIG.Fill_Remaining_Memory_Locations {true}] [get_ips logorom]
+generate_target {instantiation_template} [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci]
+update_compile_order -fileset sources_1
+generate_target all [get_files  c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci]
+catch { config_ip_cache -export [get_ips -all logorom] }
+export_ip_user_files -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci]
+launch_runs -jobs 12 logorom_synth_1
+export_simulation -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci] -directory C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files -ipstatic_source_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/modelsim} {questa=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/questa} {riviera=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/riviera} {activehdl=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name textram -dir c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {textram} CONFIG.Memory_Type {Simple_Dual_Port_RAM} CONFIG.Write_Width_A {8} CONFIG.Write_Depth_A {4096} CONFIG.Read_Width_A {8} CONFIG.Operating_Mode_A {READ_FIRST} CONFIG.Write_Width_B {8} CONFIG.Read_Width_B {8} CONFIG.Enable_B {Always_Enabled} CONFIG.Register_PortA_Output_of_Memory_Primitives {false} CONFIG.Register_PortB_Output_of_Memory_Primitives {false} CONFIG.Port_B_Clock {100} CONFIG.Port_B_Enable_Rate {100}] [get_ips textram]
+generate_target {instantiation_template} [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci]
+update_compile_order -fileset sources_1
+generate_target all [get_files  c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci]
+catch { config_ip_cache -export [get_ips -all textram] }
+export_ip_user_files -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci]
+launch_runs -jobs 12 textram_synth_1
+export_simulation -of_objects [get_files c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci] -directory C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/sim_scripts -ip_user_files_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files -ipstatic_source_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.ip_user_files/ipstatic -lib_map_path [list {modelsim=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/modelsim} {questa=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/questa} {riviera=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/riviera} {activehdl=C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+add_files -fileset constrs_1 -norecurse C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc
+launch_runs synth_1 -jobs 24
+wait_on_run synth_1
+launch_runs impl_1 -jobs 24
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+wait_on_run impl_1
+open_hw
+connect_hw_server
+connect_hw_server
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/impl_1/alphatop.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/impl_1/alphatop.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+close_project

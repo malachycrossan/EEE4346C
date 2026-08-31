@@ -1,0 +1,5 @@
+- Configure and Generate FIFO IP fifo_buffer
+- Configure and Generate memory block IP fontrom, logorom, textram
+- Add alphatop.xdc constraint
+- Run synthesis, Implementation
+- Generate Bitstream

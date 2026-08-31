@@ -1,0 +1,130 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
+| Date         : Mon Aug 31 16:09:09 2026
+| Host         : CECS9NK92Z3 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file alphatop_control_sets_placed.rpt
+| Design       : alphatop
+| Device       : xc7a35t
+-------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    60 |
+| Unused register locations in slices containing registers |   143 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              98 |           33 |
+| No           | No                    | Yes                    |             446 |          156 |
+| No           | Yes                   | No                     |              20 |            8 |
+| Yes          | No                    | No                     |              17 |            8 |
+| Yes          | No                    | Yes                    |             766 |          265 |
+| Yes          | Yes                   | No                     |             142 |           42 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++-----------------------+--------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+
+|      Clock Signal     |                                        Enable Signal                                       |                                   Set/Reset Signal                                  | Slice Load Count | Bel Load Count |
++-----------------------+--------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+
+|  CLK1_top_BUFG        | sys_ini_reg_i_1_n_0                                                                        | RST_top_IBUF                                                                        |                1 |              1 |
+|  CLK1_top_BUFG        |                                                                                            | u2/ps2inface/clk_inter0                                                             |                1 |              4 |
+|  CLK1_top_BUFG        | u7/ct_sel_cntr_inc                                                                         | RST_top_IBUF                                                                        |                1 |              4 |
+|  clk25mhz             | u11/u5/counters.U_HCTR/c_reg[3]_0[0]                                                       | RST_top_IBUF                                                                        |                1 |              4 |
+|  CLK1_top_BUFG        | u2/ps2inface/shift_frame                                                                   | u2/ps2inface/reset_bit_count                                                        |                1 |              4 |
+|  CLK1_top_BUFG        | u9/inc_cntr                                                                                | RST_top_IBUF                                                                        |                1 |              4 |
+|  CLK1_top_BUFG        | u10//i__n_0                                                                                |                                                                                     |                2 |              4 |
+|  CLK1_top_BUFG        | u4/pt_ce                                                                                   | RST_top_IBUF                                                                        |                1 |              4 |
+|  CLK1_top_BUFG        |                                                                                            | u2/ps2inface/data_inter0                                                            |                1 |              4 |
+|  CLK1_top_BUFG        | u2/ps2inface/read_i_1_n_0                                                                  |                                                                                     |                4 |              5 |
+|  CLK1_top_BUFG        | u6/round_cnt0                                                                              | RST_top_IBUF                                                                        |                1 |              5 |
+|  CLK1_top_BUFG        |                                                                                            | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                2 |              6 |
+|  clk25mhz             | u11/u5/counters.U_CHRY/E[0]                                                                | RST_top_IBUF                                                                        |                3 |              6 |
+|  CLK1_top_BUFG        | u2/ps2inface/delay_63clk_count[5]_i_2_n_0                                                  | u2/ps2inface/delay_63clk_count[5]_i_1_n_0                                           |                2 |              6 |
+|  CLK1_top_BUFG        |                                                                                            | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                4 |              6 |
+|  clk25mhz             | u11/u5/counters.U_CHRX/c_reg[0]_0[0]                                                       | RST_top_IBUF                                                                        |                4 |              7 |
+|  CLK1_top_BUFG        | u4/pt_byte_1[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                2 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_2[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_F_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  clk25mhz             | u11/u5/counters.U_CHRX/E[0]                                                                | RST_top_IBUF                                                                        |                2 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_3[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                1 |              8 |
+|  clk50mhz             | u11/cur_x_1                                                                                | RST_top_IBUF                                                                        |                2 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_4[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                2 |              8 |
+|  clk50mhz             | u2/kbass/E[0]                                                                              | RST_top_IBUF                                                                        |                2 |              8 |
+|  CLK1_top_BUFG        | u4/pt_D_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_0_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_7[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_6[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u9/TxD_dataReg_reg[7][0]                                                                   | RST_top_IBUF                                                                        |                2 |              8 |
+|  CLK1_top_BUFG        | key_select_reg0                                                                            | RST_top_IBUF                                                                        |                4 |              8 |
+|  CLK1_top_BUFG        | u4/pt_byte_5[7]_i_1_n_0                                                                    | RST_top_IBUF                                                                        |                3 |              8 |
+|  CLK1_top_BUFG        | u2/ps2inface/load_rx_data                                                                  |                                                                                     |                2 |              8 |
+|  CLK1_top_BUFG        | u4/pt_8_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_9_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_A_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_B_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_C_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u4/pt_E_ce                                                                                 | RST_top_IBUF                                                                        |                1 |              8 |
+|  CLK1_top_BUFG        | u2/ps2inface/frame[8]_i_1_n_0                                                              | u2/ps2inface/load_tx_data_reg_n_0                                                   |                3 |              9 |
+|  clk25mhz             | u11/u5/counters.U_HCTR/E[0]                                                                | RST_top_IBUF                                                                        |                3 |             10 |
+|  clk50mhz             |                                                                                            | RST_top_IBUF                                                                        |                4 |             10 |
+|  CLK1_top_BUFG        | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/count_reg[0][0] | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                4 |             10 |
+|  CLK1_top_BUFG        | u2/ps2inface/delay_20us_count[9]_i_2_n_0                                                   | u2/ps2inface/delay_20us_count[9]_i_1_n_0                                            |                3 |             10 |
+|  CLK1_top_BUFG        | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/count_reg[0][0] | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                4 |             10 |
+|  clk50mhz             | u11/text_ram_counter0                                                                      | RST_top_IBUF                                                                        |                3 |             12 |
+|  CLK1_top_BUFG        | u2/ps2inface/delay_100us_count[0]_i_2_n_0                                                  | u2/ps2inface/clear                                                                  |                4 |             13 |
+|  clk25mhz             |                                                                                            | RST_top_IBUF                                                                        |                8 |             16 |
+|  CLK1_top_BUFG        | u10/E[0]                                                                                   | RST_top_IBUF                                                                        |                5 |             17 |
+|  CLK1_top_BUFG        | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/E[0]            | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                6 |             20 |
+|  CLK1_top_BUFG        | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/E[0]            | u8/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                4 |             20 |
+|  CLK1_top_BUFG        | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/E[0]            | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                5 |             20 |
+|  CLK1_top_BUFG        | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/E[0]            | u3/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/grstd1.grst_full.grst_f.rst_d3_reg_0 |                6 |             20 |
+|  clk25mhz             |                                                                                            |                                                                                     |                6 |             23 |
+|  u13/u1/clkdiv_0_BUFG |                                                                                            |                                                                                     |                7 |             26 |
+|  CLK1_top_BUFG        |                                                                                            |                                                                                     |               22 |             51 |
+|  CLK1_top_BUFG        | u4/dout_latch                                                                              | RST_top_IBUF                                                                        |               41 |            128 |
+|  CLK1_top_BUFG        | u6/done                                                                                    | RST_top_IBUF                                                                        |               50 |            128 |
+|  CLK1_top_BUFG        | u6/data_out0                                                                               | RST_top_IBUF                                                                        |               59 |            128 |
+|  CLK1_top_BUFG        | u4/E[0]                                                                                    | RST_top_IBUF                                                                        |               59 |            140 |
+|  CLK1_top_BUFG        |                                                                                            | RST_top_IBUF                                                                        |              144 |            420 |
++-----------------------+--------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 1      |                     1 |
+| 4      |                     8 |
+| 5      |                     2 |
+| 6      |                     4 |
+| 7      |                     1 |
+| 8      |                    22 |
+| 9      |                     1 |
+| 10     |                     5 |
+| 12     |                     1 |
+| 13     |                     1 |
+| 16+    |                    14 |
++--------+-----------------------+
+
+
