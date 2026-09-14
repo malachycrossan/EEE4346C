@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<Runs Version="1" Minor="0">
-	<Run Id="logorom_synth_1" LaunchDir="C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/logorom_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
-</Runs>
-

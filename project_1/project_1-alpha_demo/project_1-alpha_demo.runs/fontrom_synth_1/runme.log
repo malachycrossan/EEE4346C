@@ -1,0 +1,4 @@
+
+*** Running vivado
+    with args -log fontrom.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source fontrom.tcl
+
