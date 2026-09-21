@@ -1,0 +1,246 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
+| Date             : Mon Sep 21 16:01:36 2026
+| Host             : CECS9NK92Z3 running 64-bit major release  (build 9200)
+| Command          : report_power -file alphatop_power_routed.rpt -pb alphatop_power_summary_routed.pb -rpx alphatop_power_routed.rpx
+| Design           : alphatop
+| Device           : xc7a35tcpg236-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+----------------------------------+
+| Total On-Chip Power (W)  | 79.354 (Junction temp exceeded!) |
+| Design Power Budget (W)  | Unspecified*                     |
+| Power Budget Margin (W)  | NA                               |
+| Dynamic (W)              | 78.867                           |
+| Device Static (W)        | 0.488                            |
+| Effective TJA (C/W)      | 5.0                              |
+| Max Ambient (C)          | 0.0                              |
+| Junction Temperature (C) | 125.0                            |
+| Confidence Level         | Low                              |
+| Setting File             | ---                              |
+| Simulation Activity File | ---                              |
+| Design Nets Matched      | NA                               |
++--------------------------+----------------------------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++-------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
++-------------------------+-----------+----------+-----------+-----------------+
+| Slice Logic             |    31.436 |     4072 |       --- |             --- |
+|   LUT as Logic          |    29.483 |     1867 |     20800 |            8.98 |
+|   F7/F8 Muxes           |     1.206 |      497 |     32600 |            1.52 |
+|   Register              |     0.586 |     1363 |     41600 |            3.28 |
+|   CARRY4                |     0.125 |       53 |      8150 |            0.65 |
+|   BUFG                  |     0.035 |        6 |        32 |           18.75 |
+|   Others                |     0.000 |       98 |       --- |             --- |
+|   LUT as Shift Register |     0.000 |        2 |      9600 |            0.02 |
+| Signals                 |    29.291 |     2488 |       --- |             --- |
+| Block RAM               |     0.390 |      4.5 |        50 |            9.00 |
+| MMCM                    |    11.082 |        4 |         5 |           80.00 |
+| I/O                     |     6.667 |       46 |       106 |           43.40 |
+| Static Power            |     0.488 |          |           |                 |
+| Total                   |    79.354 |          |           |                 |
++-------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------+-------------+-----------+-------------+------------+
+| Vccint    |       1.000 |    61.582 |      61.240 |      0.343 |
+| Vccaux    |       1.800 |     6.694 |       6.641 |      0.053 |
+| Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18    |       1.800 |     3.136 |       3.135 |      0.001 |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccbram   |       1.000 |     0.042 |       0.030 |      0.011 |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |
++-----------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                             |
++-----------------------------+------------+--------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                                    |
+| Clock nodes activity        | Low        | User specified less than 75% of clocks                 | Provide missing clock activity with a constraint file, simulation results or by editing the "By Clock Domain" view |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view           |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views         |
+| Device models               | High       | Device models are Production                           |                                                                                                                    |
+|                             |            |                                                        |                                                                                                                    |
+| Overall confidence level    | Low        |                                                        |                                                                                                                    |
++-----------------------------+------------+--------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 5.0                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 4.6                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+--------+-----------------+
+| Clock | Domain | Constraint (ns) |
++-------+--------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++----------------------------------------------------------------------------+-----------+
+| Name                                                                       | Power (W) |
++----------------------------------------------------------------------------+-----------+
+| alphatop                                                                   |    78.867 |
+|   PS2C_top_IOBUF_inst                                                      |     0.000 |
+|   PS2D_top_IOBUF_inst                                                      |     0.000 |
+|   u0                                                                       |     2.781 |
+|   u1                                                                       |     2.784 |
+|   u10                                                                      |     0.121 |
+|   u11                                                                      |     4.095 |
+|     u1                                                                     |     2.777 |
+|     u2                                                                     |     0.173 |
+|       U0                                                                   |     0.173 |
+|         inst_blk_mem_gen                                                   |     0.173 |
+|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.173 |
+|             valid.cstr                                                     |     0.173 |
+|               ramloop[0].ram.r                                             |     0.173 |
+|                 prim_init.ram                                              |     0.173 |
+|     u3                                                                     |     0.004 |
+|       U0                                                                   |     0.004 |
+|         inst_blk_mem_gen                                                   |     0.004 |
+|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.004 |
+|             valid.cstr                                                     |     0.004 |
+|               ramloop[0].ram.r                                             |     0.004 |
+|                 prim_init.ram                                              |     0.004 |
+|     u4                                                                     |     0.269 |
+|       U0                                                                   |     0.269 |
+|         inst_blk_mem_gen                                                   |     0.269 |
+|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.269 |
+|             valid.cstr                                                     |     0.269 |
+|               ramloop[0].ram.r                                             |     0.269 |
+|                 prim_noinit.ram                                            |     0.269 |
+|     u5                                                                     |     0.656 |
+|       U_LOSR                                                               |     0.011 |
+|       counters.U_CHRX                                                      |     0.103 |
+|       counters.U_CHRY                                                      |     0.097 |
+|       counters.U_HCTR                                                      |     0.201 |
+|       counters.U_SCRX                                                      |     0.053 |
+|       counters.U_SCRY                                                      |    <0.001 |
+|       counters.U_VCTR                                                      |    <0.001 |
+|   u13                                                                      |     3.127 |
+|     u1                                                                     |     2.786 |
+|   u2                                                                       |     0.350 |
+|     kbass                                                                  |     0.007 |
+|     ps2inface                                                              |     0.343 |
+|   u3                                                                       |     0.192 |
+|     U0                                                                     |     0.192 |
+|       inst_fifo_gen                                                        |     0.192 |
+|         gconvfifo.rf                                                       |     0.192 |
+|           grf.rf                                                           |     0.192 |
+|             gntv_or_sync_fifo.gl0.rd                                       |     0.086 |
+|               grss.gdc.dc                                                  |     0.055 |
+|                 gsym_dc.dc                                                 |     0.055 |
+|               grss.rsts                                                    |     0.004 |
+|                 c1                                                         |    <0.001 |
+|                 c2                                                         |    <0.001 |
+|               rpntr                                                        |     0.027 |
+|             gntv_or_sync_fifo.gl0.wr                                       |     0.018 |
+|               gwss.wsts                                                    |     0.003 |
+|                 c0                                                         |     0.001 |
+|                 c1                                                         |    <0.001 |
+|               wpntr                                                        |     0.016 |
+|             gntv_or_sync_fifo.mem                                          |     0.081 |
+|               gbm.gbmg.gbmga.ngecc.bmg                                     |     0.081 |
+|                 inst_blk_mem_gen                                           |     0.081 |
+|                   gnbram.gnativebmg.native_blk_mem_gen                     |     0.081 |
+|                     valid.cstr                                             |     0.081 |
+|                       ramloop[0].ram.r                                     |     0.081 |
+|                         prim_noinit.ram                                    |     0.080 |
+|             rstblk                                                         |     0.008 |
+|               ngwrdrst.grst.g7serrst.gsckt_wrst.xpm_cdc_sync_rst_inst_wrst |    <0.001 |
+|   u4                                                                       |     1.064 |
+|   u6                                                                       |    55.346 |
+|     expand_key                                                             |    12.459 |
+|   u7                                                                       |     1.640 |
+|   u8                                                                       |     0.479 |
+|     U0                                                                     |     0.479 |
+|       inst_fifo_gen                                                        |     0.479 |
+|         gconvfifo.rf                                                       |     0.479 |
+|           grf.rf                                                           |     0.479 |
+|             gntv_or_sync_fifo.gl0.rd                                       |     0.224 |
+|               grss.gdc.dc                                                  |     0.180 |
+|                 gsym_dc.dc                                                 |     0.180 |
+|               grss.rsts                                                    |     0.012 |
+|                 c1                                                         |     0.001 |
+|                 c2                                                         |    <0.001 |
+|               rpntr                                                        |     0.031 |
+|             gntv_or_sync_fifo.gl0.wr                                       |     0.182 |
+|               gwss.wsts                                                    |     0.009 |
+|                 c0                                                         |     0.001 |
+|                 c1                                                         |    <0.001 |
+|               wpntr                                                        |     0.174 |
+|             gntv_or_sync_fifo.mem                                          |     0.065 |
+|               gbm.gbmg.gbmga.ngecc.bmg                                     |     0.065 |
+|                 inst_blk_mem_gen                                           |     0.065 |
+|                   gnbram.gnativebmg.native_blk_mem_gen                     |     0.065 |
+|                     valid.cstr                                             |     0.065 |
+|                       ramloop[0].ram.r                                     |     0.065 |
+|                         prim_noinit.ram                                    |     0.064 |
+|             rstblk                                                         |     0.008 |
+|               ngwrdrst.grst.g7serrst.gsckt_wrst.xpm_cdc_sync_rst_inst_wrst |    <0.001 |
+|   u9                                                                       |     0.011 |
++----------------------------------------------------------------------------+-----------+
+
+

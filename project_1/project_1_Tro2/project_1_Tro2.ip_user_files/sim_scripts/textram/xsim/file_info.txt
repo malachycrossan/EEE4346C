@@ -1,0 +1,2 @@
+textram.v,verilog,xil_defaultlib,../../../../project_1-alpha_demo.srcs/sources_1/ip/textram/sim/textram.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v
