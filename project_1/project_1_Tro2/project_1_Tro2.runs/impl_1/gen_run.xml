@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1790020764">
+  <File Type="PWROPT-DCP" Name="alphatop_pwropt.dcp"/>
+  <File Type="ROUTE-PWR" Name="alphatop_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="alphatop.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="alphatop_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="alphatop_reports.tcl"/>
+  <File Type="BG-DRC" Name="alphatop.drc"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="alphatop_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="alphatop_timing_summary_init.rpt"/>
+  <File Type="OPT-HWDEF" Name="alphatop.hwdef"/>
+  <File Type="OPT-DCP" Name="alphatop_opt.dcp"/>
+  <File Type="OPT-DRC" Name="alphatop_drc_opted.rpt"/>
+  <File Type="OPT-TIMING" Name="alphatop_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DRC" Name="alphatop_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="alphatop_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="alphatop_placed.dcp"/>
+  <File Type="PLACE-IO" Name="alphatop_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="alphatop_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="alphatop_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="alphatop_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="alphatop_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="alphatop_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="alphatop_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="alphatop_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="alphatop_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="alphatop_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="alphatop_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="alphatop_drc_physopted.rpt"/>
+  <File Type="BG-BIT" Name="alphatop.bit"/>
+  <File Type="PHYSOPT-TIMING" Name="alphatop_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="alphatop_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="alphatop_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="alphatop_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="alphatop_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="alphatop_drc_routed.pb"/>
+  <File Type="BITSTR-MSK" Name="alphatop.msk"/>
+  <File Type="ROUTE-DRC-RPX" Name="alphatop_drc_routed.rpx"/>
+  <File Type="BG-BGN" Name="alphatop.bgn"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="alphatop_methodology_drc_routed.rpt"/>
+  <File Type="BITSTR-RBT" Name="alphatop.rbt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="alphatop_methodology_drc_routed.rpx"/>
+  <File Type="BG-BIN" Name="alphatop.bin"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="alphatop_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="alphatop_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="alphatop_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="alphatop_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="alphatop_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="alphatop_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="alphatop_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="alphatop_incremental_reuse_routed.rpt"/>
+  <File Type="RDI-RDI" Name="alphatop.vdi"/>
+  <File Type="ROUTE-CLK" Name="alphatop_clock_utilization_routed.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="alphatop_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="alphatop_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="alphatop_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="alphatop_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="alphatop_timing_summary_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="alphatop.nky"/>
+  <File Type="BITSTR-BMM" Name="alphatop_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="alphatop.mmi"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="alphatop.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="alphatop.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/alpha_staging_Tro2/async_transmitter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/ct_def.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/kb2ascii.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/kbtop.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/led_graph.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/pt_exp.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/sevseg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/tx_ctrl.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/video_ctrl.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/Ps2Inerface.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/aes_package.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/aes128_fast.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/clkDllCtrl.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/clkDllCtrl0.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/clkDllCtrl0_glb.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/clkDllCtrl1.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/ctrm.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/key_expander.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/losr.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/vga80x40.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/alpha_staging_Tro2/alphatop.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/alpha_staging/fontrom.coe">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../project_1-alpha_demo/alpha_staging/fontrom.coe"/>
+        <Attr Name="ImportTime" Val="1789418970"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/alpha_staging/logorom.coe">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../project_1-alpha_demo/alpha_staging/logorom.coe"/>
+        <Attr Name="ImportTime" Val="1789418970"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="alphatop"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/alpha_staging/alphatop.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../project_1-alpha_demo/alpha_staging/alphatop.xdc"/>
+        <Attr Name="ImportTime" Val="1789418970"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2017"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="fifo_buffer"/>
+  <BlockFileSet Type="BlockSrcs" Name="textram"/>
+  <BlockFileSet Type="BlockSrcs" Name="fontrom"/>
+  <BlockFileSet Type="BlockSrcs" Name="logorom"/>
+</GenRun>
