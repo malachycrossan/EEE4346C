@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="fifo_buffer_synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1788205710">
+  <File Type="PA-TCL" Name="fifo_buffer.tcl"/>
+  <File Type="REPORTS-TCL" Name="fifo_buffer_reports.tcl"/>
+  <File Type="RDS-RDS" Name="fifo_buffer.vds"/>
+  <File Type="RDS-UTIL" Name="fifo_buffer_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="fifo_buffer_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="fifo_buffer.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/fifo_buffer">
+    <File Path="$PSRCDIR/sources_1/ip/fifo_buffer/fifo_buffer.xci">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci"/>
+        <Attr Name="ImportTime" Val="1789418970"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="fifo_buffer"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/fifo_buffer">
+    <File Path="$PSRCDIR/sources_1/ip/fifo_buffer/fifo_buffer.xci">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci"/>
+        <Attr Name="ImportTime" Val="1789418970"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="fifo_buffer"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2017"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

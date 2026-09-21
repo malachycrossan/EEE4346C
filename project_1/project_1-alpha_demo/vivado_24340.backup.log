@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon Sep 14 16:56:00 2026
+# Process ID: 24340
+# Current directory: C:/Users/ma378458/EEE4346C/project_1/project_1-alpha_demo
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent3272 C:\Users\ma378458\EEE4346C\project_1\project_1-alpha_demo\project_1-alpha_demo.xpr
+# Log file: C:/Users/ma378458/EEE4346C/project_1/project_1-alpha_demo/vivado.log
+# Journal file: C:/Users/ma378458/EEE4346C/project_1/project_1-alpha_demo\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ma378458/EEE4346C/project_1/project_1-alpha_demo/project_1-alpha_demo.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2017.4/data/ip'.
+update_compile_order -fileset sources_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 24
+[Mon Sep 14 16:56:22 2026] Launched impl_1...
+Run output will be captured here: C:/Users/ma378458/EEE4346C/project_1/project_1-alpha_demo/project_1-alpha_demo.runs/impl_1/runme.log

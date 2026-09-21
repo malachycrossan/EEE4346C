@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon Sep 14 16:50:21 2026
+# Process ID: 6816
+# Current directory: C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/logorom_synth_1
+# Command line: vivado.exe -log logorom.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source logorom.tcl
+# Log file: C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/logorom_synth_1/logorom.vds
+# Journal file: C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/logorom_synth_1\vivado.jou
+#-----------------------------------------------------------
+source logorom.tcl -notrace
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP logorom, cache-ID = 890dcd9f42fee1cb.
+INFO: [Common 17-206] Exiting Vivado at Mon Sep 14 16:50:25 2026...
