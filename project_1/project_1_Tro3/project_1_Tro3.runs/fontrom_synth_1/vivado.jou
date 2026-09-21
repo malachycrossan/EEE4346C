@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon Sep 21 16:11:43 2026
+# Process ID: 11536
+# Current directory: C:/Users/ma378458/EEE4346C/project_1/project_1_Tro3/project_1_Tro3.runs/fontrom_synth_1
+# Command line: vivado.exe -log fontrom.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fontrom.tcl
+# Log file: C:/Users/ma378458/EEE4346C/project_1/project_1_Tro3/project_1_Tro3.runs/fontrom_synth_1/fontrom.vds
+# Journal file: C:/Users/ma378458/EEE4346C/project_1/project_1_Tro3/project_1_Tro3.runs/fontrom_synth_1\vivado.jou
+#-----------------------------------------------------------
+source fontrom.tcl -notrace
