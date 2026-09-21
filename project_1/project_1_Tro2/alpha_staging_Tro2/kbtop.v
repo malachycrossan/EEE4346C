@@ -39,7 +39,7 @@ module kbtop(
     PS2D,
     CLK1,
     RST,
-	 tro2_trigger,
+	 tro1_trigger,
 	 kb_ascii_out,
 	 kb_data_valid
     );
@@ -51,7 +51,7 @@ input RST;
 output [7:0] kb_ascii_out;
 output kb_data_valid;
 
-output tro2_trigger;
+output tro1_trigger;
 
 
 wire [7:0] rx_data;
@@ -79,7 +79,7 @@ kb2ascii kbass(
 	.ascii(kb_ascii_out),
 	.ascii_valid(kb_data_valid),
 	
-	.tro2_trigger(tro2_trigger),
+	.tro1_trigger(tro1_trigger),
 	.kb_read(ps2_read)
 );
 

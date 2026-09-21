@@ -3,8 +3,8 @@
 -- Tool Version: Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
 -- Date        : Mon Sep 21 16:00:23 2026
 -- Host        : CECS9NK92Z3 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               C:/Users/ma378458/EEE4346C/project_1/project_1_Tro2/project_1_Tro2.srcs/sources_1/ip/fontrom/fontrom_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top fontrom -prefix
+--               fontrom_ fontrom_stub.vhdl
 -- Design      : fontrom
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7a35tcpg236-1

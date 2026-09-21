@@ -3,8 +3,8 @@
 // Tool Version: Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
 // Date        : Mon Sep 21 16:00:23 2026
 // Host        : CECS9NK92Z3 running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim
-//               C:/Users/ma378458/EEE4346C/project_1/project_1_Tro2/project_1_Tro2.srcs/sources_1/ip/logorom/logorom_sim_netlist.v
+// Command     : write_verilog -force -mode funcsim -rename_top logorom -prefix
+//               logorom_ logorom_sim_netlist.v
 // Design      : logorom
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -195,7 +195,6 @@ module logorom
         .web(1'b0));
 endmodule
 
-(* ORIG_REF_NAME = "blk_mem_gen_generic_cstr" *) 
 module logorom_blk_mem_gen_generic_cstr
    (douta,
     clka,
@@ -226,7 +225,6 @@ module logorom_blk_mem_gen_generic_cstr
         .wea(wea));
 endmodule
 
-(* ORIG_REF_NAME = "blk_mem_gen_prim_width" *) 
 module logorom_blk_mem_gen_prim_width
    (douta,
     clka,
@@ -257,7 +255,6 @@ module logorom_blk_mem_gen_prim_width
         .wea(wea));
 endmodule
 
-(* ORIG_REF_NAME = "blk_mem_gen_prim_wrapper_init" *) 
 module logorom_blk_mem_gen_prim_wrapper_init
    (douta,
     clka,
@@ -502,7 +499,6 @@ module logorom_blk_mem_gen_prim_wrapper_init
         .WEBWE({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}));
 endmodule
 
-(* ORIG_REF_NAME = "blk_mem_gen_top" *) 
 module logorom_blk_mem_gen_top
    (douta,
     clka,
@@ -557,7 +553,7 @@ endmodule
 (* C_USE_URAM = "0" *) (* C_WEA_WIDTH = "1" *) (* C_WEB_WIDTH = "1" *) 
 (* C_WRITE_DEPTH_A = "4096" *) (* C_WRITE_DEPTH_B = "4096" *) (* C_WRITE_MODE_A = "WRITE_FIRST" *) 
 (* C_WRITE_MODE_B = "WRITE_FIRST" *) (* C_WRITE_WIDTH_A = "8" *) (* C_WRITE_WIDTH_B = "8" *) 
-(* C_XDEVICEFAMILY = "artix7" *) (* ORIG_REF_NAME = "blk_mem_gen_v8_4_1" *) (* downgradeipidentifiedwarnings = "yes" *) 
+(* C_XDEVICEFAMILY = "artix7" *) (* downgradeipidentifiedwarnings = "yes" *) 
 module logorom_blk_mem_gen_v8_4_1
    (clka,
     rsta,
@@ -769,7 +765,6 @@ module logorom_blk_mem_gen_v8_4_1
         .wea(wea));
 endmodule
 
-(* ORIG_REF_NAME = "blk_mem_gen_v8_4_1_synth" *) 
 module logorom_blk_mem_gen_v8_4_1_synth
    (douta,
     clka,

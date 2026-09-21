@@ -39,7 +39,7 @@ module kb2ascii(
     ascii,
 	 ascii_valid,
 	 
-	 tro2_trigger,
+	 tro1_trigger,
 	 clk,
 	 kb_read,
 	 rst
@@ -49,7 +49,7 @@ input [7:0] scan_code;
 output [7:0] ascii;
 output ascii_valid;
 
-output tro2_trigger;
+output tro1_trigger;
 input clk,rst;
 input kb_read;
 	 
@@ -59,8 +59,8 @@ reg ascii_ready;
 reg shift_key;
 
 //Verilog-2000:
-reg tro2_trigger;
-wire tro2_ini = 1'b0;
+reg tro1_trigger;
+wire tro1_ini = 1'b0;
 
 always@(posedge clk or posedge rst)
 	if(rst) ascii<=8'h00;
@@ -204,7 +204,7 @@ always@(posedge clk or posedge rst)
 	if(rst)
 		ascii_valid <= 1'b0;
 	else
-		if(ascii_ready && ascii!=8'hFF && ascii!=8'hEE && tro2_trigger == 1'b0)
+		if(ascii_ready && ascii!=8'hFF && ascii!=8'hEE && tro1_trigger == 1'b0)
 			ascii_valid <= 1'b1;
 		else
 			ascii_valid <= 1'b0;
@@ -216,11 +216,11 @@ end
 
 always@(posedge clk)
 	if(trigger_ini == 1'b0) begin
-			tro2_trigger <= 1'b0;
+			tro1_trigger <= 1'b0;
 			trigger_ini <= ~trigger_ini;
 			end
 	else if(ascii == 8'hEE)
-			tro2_trigger <= 1'b1;
+			tro1_trigger <= 1'b1;
 
 	
 

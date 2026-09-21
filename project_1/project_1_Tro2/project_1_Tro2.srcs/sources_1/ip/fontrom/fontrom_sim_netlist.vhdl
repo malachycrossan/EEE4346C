@@ -3,8 +3,8 @@
 -- Tool Version: Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
 -- Date        : Mon Sep 21 16:00:23 2026
 -- Host        : CECS9NK92Z3 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim
---               C:/Users/ma378458/EEE4346C/project_1/project_1_Tro2/project_1_Tro2.srcs/sources_1/ip/fontrom/fontrom_sim_netlist.vhdl
+-- Command     : write_vhdl -force -mode funcsim -rename_top fontrom -prefix
+--               fontrom_ fontrom_sim_netlist.vhdl
 -- Design      : fontrom
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -22,8 +22,6 @@ entity fontrom_blk_mem_gen_prim_wrapper_init is
     dina : in STD_LOGIC_VECTOR ( 7 downto 0 );
     wea : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_prim_wrapper_init : entity is "blk_mem_gen_prim_wrapper_init";
 end fontrom_blk_mem_gen_prim_wrapper_init;
 
 architecture STRUCTURE of fontrom_blk_mem_gen_prim_wrapper_init is
@@ -274,8 +272,6 @@ entity fontrom_blk_mem_gen_prim_width is
     dina : in STD_LOGIC_VECTOR ( 7 downto 0 );
     wea : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_prim_width : entity is "blk_mem_gen_prim_width";
 end fontrom_blk_mem_gen_prim_width;
 
 architecture STRUCTURE of fontrom_blk_mem_gen_prim_width is
@@ -301,8 +297,6 @@ entity fontrom_blk_mem_gen_generic_cstr is
     dina : in STD_LOGIC_VECTOR ( 7 downto 0 );
     wea : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_generic_cstr : entity is "blk_mem_gen_generic_cstr";
 end fontrom_blk_mem_gen_generic_cstr;
 
 architecture STRUCTURE of fontrom_blk_mem_gen_generic_cstr is
@@ -328,8 +322,6 @@ entity fontrom_blk_mem_gen_top is
     dina : in STD_LOGIC_VECTOR ( 7 downto 0 );
     wea : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_top : entity is "blk_mem_gen_top";
 end fontrom_blk_mem_gen_top;
 
 architecture STRUCTURE of fontrom_blk_mem_gen_top is
@@ -355,8 +347,6 @@ entity fontrom_blk_mem_gen_v8_4_1_synth is
     dina : in STD_LOGIC_VECTOR ( 7 downto 0 );
     wea : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_v8_4_1_synth : entity is "blk_mem_gen_v8_4_1_synth";
 end fontrom_blk_mem_gen_v8_4_1_synth;
 
 architecture STRUCTURE of fontrom_blk_mem_gen_v8_4_1_synth is
@@ -586,8 +576,6 @@ entity fontrom_blk_mem_gen_v8_4_1 is
   attribute C_WRITE_WIDTH_B of fontrom_blk_mem_gen_v8_4_1 : entity is 8;
   attribute C_XDEVICEFAMILY : string;
   attribute C_XDEVICEFAMILY of fontrom_blk_mem_gen_v8_4_1 : entity is "artix7";
-  attribute ORIG_REF_NAME : string;
-  attribute ORIG_REF_NAME of fontrom_blk_mem_gen_v8_4_1 : entity is "blk_mem_gen_v8_4_1";
   attribute downgradeipidentifiedwarnings : string;
   attribute downgradeipidentifiedwarnings of fontrom_blk_mem_gen_v8_4_1 : entity is "yes";
 end fontrom_blk_mem_gen_v8_4_1;
