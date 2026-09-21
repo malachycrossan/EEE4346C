@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc rfile:../../../alpha_staging/alphatop.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc rfile:../../../project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
 set_property PACKAGE_PIN V4 [get_ports {an[2]}]
 set_property src_info {type:XDC file:1 line:4 export:INPUT save:INPUT read:READ} [current_design]

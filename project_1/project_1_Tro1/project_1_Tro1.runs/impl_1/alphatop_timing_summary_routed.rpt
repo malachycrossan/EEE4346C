@@ -1,7 +1,7 @@
 Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
-| Date         : Mon Sep 14 16:51:39 2026
+| Date         : Mon Sep 21 15:41:51 2026
 | Host         : CECS9NK92Z3 running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -file alphatop_timing_summary_routed.rpt -rpx alphatop_timing_summary_routed.rpx -warn_on_violation
 | Design       : alphatop
@@ -52,7 +52,7 @@ Table of Contents
 
 1. checking no_clock
 --------------------
- There are 1500 register/latch pins with no clock driven by root clock pin: CLK_in (HIGH)
+ There are 1512 register/latch pins with no clock driven by root clock pin: CLK_in (HIGH)
 
 
 2. checking constant_clock
@@ -67,7 +67,7 @@ Table of Contents
 
 4. checking unconstrained_internal_endpoints
 --------------------------------------------
- There are 3920 pins that are not constrained for maximum delay. (HIGH)
+ There are 3954 pins that are not constrained for maximum delay. (HIGH)
 
  There are 0 pins that are not constrained for maximum delay due to constant clock.
 

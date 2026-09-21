@@ -14,183 +14,205 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 2816 
+INFO: Helper process launched with PID 23500 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 359.543 ; gain = 103.156
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 358.320 ; gain = 102.398
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'alphatop' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v:38]
-INFO: [Synth 8-638] synthesizing module 'clkDllCtrl0_glb' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0_glb.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'alphatop' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:38]
+	Parameter IDLE_STATE bound to: 10'b0000000001 
+	Parameter L1_STATE bound to: 10'b0000000010 
+	Parameter L2_STATE bound to: 10'b0000000100 
+	Parameter L3_STATE bound to: 10'b0000001000 
+	Parameter L4_STATE bound to: 10'b0000010000 
+	Parameter L5_STATE bound to: 10'b0000100000 
+	Parameter L6_STATE bound to: 10'b0001000000 
+	Parameter L7_STATE bound to: 10'b0010000000 
+	Parameter L8_STATE bound to: 10'b0100000000 
+	Parameter L9_STATE bound to: 10'b1000000000 
+	Parameter IDLE_CASE bound to: 10'bxxxxxxxxx1 
+	Parameter L1_CASE bound to: 10'bxxxxxxxx1x 
+	Parameter L2_CASE bound to: 10'bxxxxxxx1xx 
+	Parameter L3_CASE bound to: 10'bxxxxxx1xxx 
+	Parameter L4_CASE bound to: 10'bxxxxx1xxxx 
+	Parameter L5_CASE bound to: 10'bxxxx1xxxxx 
+	Parameter L6_CASE bound to: 10'bxxx1xxxxxx 
+	Parameter L7_CASE bound to: 10'bxx1xxxxxxx 
+	Parameter L8_CASE bound to: 10'bx1xxxxxxxx 
+	Parameter L9_CASE bound to: 10'b1xxxxxxxxx 
+INFO: [Synth 8-638] synthesizing module 'clkDllCtrl0_glb' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0_glb.vhd:37]
 	Parameter CLKDV_DIVIDE bound to: 2.000000 - type: float 
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter STARTUP_WAIT bound to: 1 - type: bool 
-INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0_glb.vhd:95]
+INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0_glb.vhd:95]
 INFO: [Synth 8-638] synthesizing module 'CLKDLL' [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter FACTORY_JF bound to: 16'b1100000010000000 
 	Parameter STARTUP_WAIT bound to: 1 - type: bool 
 	Parameter CLKDV_DIVIDE bound to: 2.000000 - type: float 
 INFO: [Synth 8-256] done synthesizing module 'CLKDLL' (1#1) [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
-INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl0_glb' (2#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0_glb.vhd:37]
-INFO: [Synth 8-638] synthesizing module 'clkDllCtrl1' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl1.vhd:52]
+INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl0_glb' (2#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0_glb.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'clkDllCtrl1' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl1.vhd:52]
 	Parameter CLKDV_DIVIDE bound to: 2.500000 - type: float 
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter STARTUP_WAIT bound to: 0 - type: bool 
-INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl1.vhd:112]
+INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl1.vhd:112]
 INFO: [Synth 8-638] synthesizing module 'CLKDLL__parameterized1' [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter FACTORY_JF bound to: 16'b1100000010000000 
 	Parameter STARTUP_WAIT bound to: 0 - type: bool 
 	Parameter CLKDV_DIVIDE bound to: 2.500000 - type: float 
 INFO: [Synth 8-256] done synthesizing module 'CLKDLL__parameterized1' (2#1) [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
-INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl1' (3#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl1.vhd:52]
-INFO: [Synth 8-638] synthesizing module 'video_ctrl' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:38]
-INFO: [Synth 8-638] synthesizing module 'clkDllCtrl0' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl1' (3#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl1.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'video_ctrl' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:38]
+INFO: [Synth 8-638] synthesizing module 'clkDllCtrl0' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0.vhd:37]
 	Parameter CLKDV_DIVIDE bound to: 2.000000 - type: float 
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter STARTUP_WAIT bound to: 1 - type: bool 
-INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0.vhd:95]
-INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl0' (4#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0.vhd:37]
-INFO: [Synth 8-638] synthesizing module 'fontrom' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/fontrom_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'fontrom' (5#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/fontrom_stub.v:6]
-WARNING: [Synth 8-350] instance 'u2' of module 'fontrom' requires 5 connections, but only 3 given [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:99]
-INFO: [Synth 8-638] synthesizing module 'logorom' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/logorom_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'logorom' (6#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/logorom_stub.v:6]
-WARNING: [Synth 8-350] instance 'u3' of module 'logorom' requires 6 connections, but only 4 given [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:106]
-INFO: [Synth 8-638] synthesizing module 'textram' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/textram_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'textram' (7#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/textram_stub.v:6]
-INFO: [Synth 8-638] synthesizing module 'vga80x40' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:53]
+INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0.vhd:95]
+INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl0' (4#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0.vhd:37]
+INFO: [Synth 8-638] synthesizing module 'fontrom' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/fontrom_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'fontrom' (5#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/fontrom_stub.v:6]
+WARNING: [Synth 8-350] instance 'u2' of module 'fontrom' requires 5 connections, but only 3 given [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:99]
+INFO: [Synth 8-638] synthesizing module 'logorom' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/logorom_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'logorom' (6#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/logorom_stub.v:6]
+WARNING: [Synth 8-350] instance 'u3' of module 'logorom' requires 6 connections, but only 4 given [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:106]
+INFO: [Synth 8-638] synthesizing module 'textram' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/textram_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'textram' (7#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/textram_stub.v:6]
+INFO: [Synth 8-638] synthesizing module 'vga80x40' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:53]
 	Parameter M bound to: 794 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_HCTR' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:210]
-INFO: [Synth 8-638] synthesizing module 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_HCTR' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:210]
+INFO: [Synth 8-638] synthesizing module 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 794 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 525 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_VCTR' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:213]
-INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized1' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_VCTR' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:213]
+INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized1' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 525 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized1' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized1' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_CHRX' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:220]
-INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized3' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_CHRX' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:220]
+INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized3' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 8 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized3' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized3' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 12 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_CHRY' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:221]
-INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized5' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_CHRY' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:221]
+INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized5' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 12 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized5' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized5' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 80 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_SCRX' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:222]
-INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized7' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_SCRX' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:222]
+INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized7' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 80 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized7' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized7' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 40 - type: integer 
-INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:28' bound to instance 'U_SCRY' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:223]
-INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized9' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-3491] module 'ctrm' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:28' bound to instance 'U_SCRY' of component 'ctrm' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:223]
+INFO: [Synth 8-638] synthesizing module 'ctrm__parameterized9' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter M bound to: 40 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized9' (8#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'ctrm__parameterized9' (8#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:42]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-3491] module 'losr' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/losr.vhd:31' bound to instance 'U_LOSR' of component 'losr' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:256]
-INFO: [Synth 8-638] synthesizing module 'losr' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/losr.vhd:44]
+INFO: [Synth 8-3491] module 'losr' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/losr.vhd:31' bound to instance 'U_LOSR' of component 'losr' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:256]
+INFO: [Synth 8-638] synthesizing module 'losr' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/losr.vhd:44]
 	Parameter N bound to: 8 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'losr' (9#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/losr.vhd:44]
-INFO: [Synth 8-256] done synthesizing module 'vga80x40' (10#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:53]
-INFO: [Synth 8-256] done synthesizing module 'video_ctrl' (11#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:38]
-INFO: [Synth 8-638] synthesizing module 'kbtop' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:37]
-INFO: [Synth 8-638] synthesizing module 'ps2interface' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:183]
-INFO: [Synth 8-256] done synthesizing module 'ps2interface' (12#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:183]
-INFO: [Synth 8-638] synthesizing module 'kb2ascii' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v:37]
-INFO: [Synth 8-256] done synthesizing module 'kb2ascii' (13#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v:37]
-WARNING: [Synth 8-3848] Net tx_data in module/entity kbtop does not have driver. [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:55]
-WARNING: [Synth 8-3848] Net ps2_write in module/entity kbtop does not have driver. [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:56]
-INFO: [Synth 8-256] done synthesizing module 'kbtop' (14#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:37]
-INFO: [Synth 8-638] synthesizing module 'fifo_buffer' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/fifo_buffer_stub.v:6]
-INFO: [Synth 8-256] done synthesizing module 'fifo_buffer' (15#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/realtime/fifo_buffer_stub.v:6]
-WARNING: [Synth 8-350] instance 'u3' of module 'fifo_buffer' requires 11 connections, but only 9 given [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v:177]
-INFO: [Synth 8-638] synthesizing module 'pt_exp' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v:37]
-WARNING: [Synth 8-6014] Unused sequential element pt_sel_cntr_f_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v:189]
-INFO: [Synth 8-256] done synthesizing module 'pt_exp' (16#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v:37]
-INFO: [Synth 8-638] synthesizing module 'aes128_fast' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:69]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:354]
-INFO: [Synth 8-3491] module 'key_expander' declared at 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:55' bound to instance 'expand_key' of component 'key_expander' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:287]
-INFO: [Synth 8-638] synthesizing module 'key_expander' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:72]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd:86]
-INFO: [Synth 8-256] done synthesizing module 'key_expander' (17#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:72]
-WARNING: [Synth 8-6014] Unused sequential element load_d1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:352]
-INFO: [Synth 8-256] done synthesizing module 'aes128_fast' (18#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:69]
-INFO: [Synth 8-638] synthesizing module 'ct_def' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v:37]
-INFO: [Synth 8-256] done synthesizing module 'ct_def' (19#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v:37]
-WARNING: [Synth 8-350] instance 'u8' of module 'fifo_buffer' requires 11 connections, but only 9 given [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v:226]
-INFO: [Synth 8-638] synthesizing module 'tx_ctrl' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v:37]
-WARNING: [Synth 8-6014] Unused sequential element cntr_stop_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v:101]
-INFO: [Synth 8-256] done synthesizing module 'tx_ctrl' (20#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v:37]
-INFO: [Synth 8-638] synthesizing module 'async_transmitter' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/async_transmitter.v:6]
+INFO: [Synth 8-256] done synthesizing module 'losr' (9#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/losr.vhd:44]
+INFO: [Synth 8-256] done synthesizing module 'vga80x40' (10#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'video_ctrl' (11#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:38]
+INFO: [Synth 8-638] synthesizing module 'kbtop' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:37]
+INFO: [Synth 8-638] synthesizing module 'ps2interface' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:183]
+INFO: [Synth 8-256] done synthesizing module 'ps2interface' (12#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:183]
+INFO: [Synth 8-638] synthesizing module 'kb2ascii' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kb2ascii.v:37]
+INFO: [Synth 8-256] done synthesizing module 'kb2ascii' (13#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kb2ascii.v:37]
+WARNING: [Synth 8-3848] Net tx_data in module/entity kbtop does not have driver. [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:55]
+WARNING: [Synth 8-3848] Net ps2_write in module/entity kbtop does not have driver. [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:56]
+INFO: [Synth 8-256] done synthesizing module 'kbtop' (14#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:37]
+INFO: [Synth 8-3536] HDL ADVISOR - Pragma parallel_case detected. Simulation mismatch may occur [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:212]
+INFO: [Synth 8-3536] HDL ADVISOR - Pragma full_case detected. Simulation mismatch may occur [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:212]
+INFO: [Synth 8-638] synthesizing module 'fifo_buffer' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/fifo_buffer_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'fifo_buffer' (15#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/realtime/fifo_buffer_stub.v:6]
+WARNING: [Synth 8-350] instance 'u3' of module 'fifo_buffer' requires 11 connections, but only 9 given [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:330]
+INFO: [Synth 8-638] synthesizing module 'pt_exp' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v:37]
+WARNING: [Synth 8-6014] Unused sequential element pt_sel_cntr_f_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v:189]
+INFO: [Synth 8-256] done synthesizing module 'pt_exp' (16#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v:37]
+INFO: [Synth 8-638] synthesizing module 'aes128_fast' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:71]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:354]
+INFO: [Synth 8-3491] module 'key_expander' declared at 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:55' bound to instance 'expand_key' of component 'key_expander' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:292]
+INFO: [Synth 8-638] synthesizing module 'key_expander' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:72]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'key_expander' (17#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:72]
+WARNING: [Synth 8-6014] Unused sequential element load_d1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:357]
+INFO: [Synth 8-256] done synthesizing module 'aes128_fast' (18#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:71]
+INFO: [Synth 8-638] synthesizing module 'ct_def' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ct_def.v:37]
+INFO: [Synth 8-256] done synthesizing module 'ct_def' (19#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ct_def.v:37]
+WARNING: [Synth 8-350] instance 'u8' of module 'fifo_buffer' requires 11 connections, but only 9 given [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:379]
+INFO: [Synth 8-638] synthesizing module 'tx_ctrl' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v:37]
+WARNING: [Synth 8-6014] Unused sequential element cntr_stop_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v:101]
+INFO: [Synth 8-256] done synthesizing module 'tx_ctrl' (20#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v:37]
+INFO: [Synth 8-638] synthesizing module 'async_transmitter' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/async_transmitter.v:6]
 	Parameter ClkFrequency bound to: 50000000 - type: integer 
 	Parameter Baud bound to: 9600 - type: integer 
 	Parameter RegisterInputData bound to: 1 - type: integer 
 	Parameter BaudGeneratorAccWidth bound to: 16 - type: integer 
-INFO: [Synth 8-256] done synthesizing module 'async_transmitter' (21#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/async_transmitter.v:6]
-INFO: [Synth 8-638] synthesizing module 'led_graph' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/led_graph.v:37]
-INFO: [Synth 8-256] done synthesizing module 'led_graph' (22#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/led_graph.v:37]
-INFO: [Synth 8-638] synthesizing module 'sevseg' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:37]
-INFO: [Synth 8-638] synthesizing module 'clkDllCtrl' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'async_transmitter' (21#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/async_transmitter.v:6]
+INFO: [Synth 8-638] synthesizing module 'led_graph' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/led_graph.v:37]
+INFO: [Synth 8-256] done synthesizing module 'led_graph' (22#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/led_graph.v:37]
+INFO: [Synth 8-638] synthesizing module 'sevseg' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:37]
+INFO: [Synth 8-638] synthesizing module 'clkDllCtrl' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl.vhd:37]
 	Parameter CLKDV_DIVIDE bound to: 16.000000 - type: float 
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter STARTUP_WAIT bound to: 0 - type: bool 
-INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl.vhd:94]
+INFO: [Synth 8-3491] module 'CLKDLL' declared at 'C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867' bound to instance 'CLKDLL_inst' of component 'CLKDLL' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl.vhd:94]
 INFO: [Synth 8-638] synthesizing module 'CLKDLL__parameterized2' [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
 	Parameter DUTY_CYCLE_CORRECTION bound to: 1 - type: bool 
 	Parameter FACTORY_JF bound to: 16'b1100000010000000 
 	Parameter STARTUP_WAIT bound to: 0 - type: bool 
 	Parameter CLKDV_DIVIDE bound to: 16.000000 - type: float 
 INFO: [Synth 8-256] done synthesizing module 'CLKDLL__parameterized2' (22#1) [C:/Xilinx/Vivado/2017.4/scripts/rt/data/unisim_comp.v:52867]
-INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl' (23#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl.vhd:37]
-WARNING: [Synth 8-567] referenced signal 'dp0' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:95]
-WARNING: [Synth 8-567] referenced signal 'dp1' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:95]
-WARNING: [Synth 8-567] referenced signal 'dp2' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:95]
-WARNING: [Synth 8-567] referenced signal 'state_decode' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:95]
-WARNING: [Synth 8-567] referenced signal 'dp3' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:95]
-INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:116]
-INFO: [Synth 8-256] done synthesizing module 'sevseg' (24#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:37]
-INFO: [Synth 8-256] done synthesizing module 'alphatop' (25#1) [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v:38]
+INFO: [Synth 8-256] done synthesizing module 'clkDllCtrl' (23#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl.vhd:37]
+WARNING: [Synth 8-567] referenced signal 'dp0' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:95]
+WARNING: [Synth 8-567] referenced signal 'dp1' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:95]
+WARNING: [Synth 8-567] referenced signal 'dp2' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:95]
+WARNING: [Synth 8-567] referenced signal 'state_decode' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:95]
+WARNING: [Synth 8-567] referenced signal 'dp3' should be on the sensitivity list [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:95]
+INFO: [Synth 8-226] default block is never used [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:116]
+INFO: [Synth 8-256] done synthesizing module 'sevseg' (24#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:37]
+INFO: [Synth 8-256] done synthesizing module 'alphatop' (25#1) [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v:38]
 WARNING: [Synth 8-3917] design alphatop has port vgaRed[1] driven by constant 1
 WARNING: [Synth 8-3917] design alphatop has port vgaRed[0] driven by constant 1
 WARNING: [Synth 8-3917] design alphatop has port vgaGreen[1] driven by constant 1
@@ -201,7 +223,7 @@ WARNING: [Synth 8-3331] design vga80x40 has unconnected port ocry[7]
 WARNING: [Synth 8-3331] design vga80x40 has unconnected port ocry[6]
 WARNING: [Synth 8-3331] design vga80x40 has unconnected port octl[3]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 446.641 ; gain = 190.254
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 446.449 ; gain = 190.527
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -210,17 +232,17 @@ Report Check Netlist:
 +------+------------------+-------+---------+-------+------------------+
 |1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
 +------+------------------+-------+---------+-------+------------------+
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[7] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[6] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[5] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[4] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[3] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[2] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[1] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[0] to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
-WARNING: [Synth 8-3295] tying undriven pin ps2inface:write to constant 0 [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[7] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[6] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[5] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[4] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[3] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[2] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[1] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:tx_data[0] to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
+WARNING: [Synth 8-3295] tying undriven pin ps2inface:write to constant 0 [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v:58]
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 446.641 ; gain = 190.254
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 446.449 ; gain = 190.527
 ---------------------------------------------------------------------------------
 INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
 WARNING: [Netlist 29-365] DCM_ADV instance 'u0/CLKDLL_inst' has been transformed into an MMCM. Please check the output clock waveforms for correctness. If the output clocks are incorrect, modify your design to use the MMCME<#>_ADV native to the target architecture.
@@ -237,19 +259,19 @@ INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u3'
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u3'
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u8'
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u8'
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp5/fontrom_in_context.xdc] for cell 'u11/u2'
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp5/fontrom_in_context.xdc] for cell 'u11/u2'
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp6/logorom_in_context.xdc] for cell 'u11/u3'
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp6/logorom_in_context.xdc] for cell 'u11/u3'
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp7/textram_in_context.xdc] for cell 'u11/u4'
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/.Xil/Vivado-4640-CECS9NK92Z3/dcp7/textram_in_context.xdc] for cell 'u11/u4'
-Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc]
-Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/alphatop_propImpl.xdc].
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u3'
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u3'
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u8'
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp4/fifo_buffer_in_context.xdc] for cell 'u8'
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp5/fontrom_in_context.xdc] for cell 'u11/u2'
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp5/fontrom_in_context.xdc] for cell 'u11/u2'
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp6/logorom_in_context.xdc] for cell 'u11/u3'
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp6/logorom_in_context.xdc] for cell 'u11/u3'
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp7/textram_in_context.xdc] for cell 'u11/u4'
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/.Xil/Vivado-12860-CECS9NK92Z3/dcp7/textram_in_context.xdc] for cell 'u11/u4'
+Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc]
+Finished Parsing XDC File [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/alphatop_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/alphatop_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
@@ -257,16 +279,16 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 4 instances were transformed.
   CLKDLL => MMCME2_ADV (inverted pins: PSINCDEC): 4 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 772.477 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 772.609 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 772.477 ; gain = 516.090
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 772.609 ; gain = 516.688
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 772.477 ; gain = 516.090
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 772.609 ; gain = 516.688
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -277,13 +299,13 @@ Applied set_property DONT_TOUCH = true for u11/u4. (constraint file  auto genera
 Applied set_property DONT_TOUCH = true for u3. (constraint file  auto generated constraint, line ).
 Applied set_property DONT_TOUCH = true for u8. (constraint file  auto generated constraint, line ).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 772.477 ; gain = 516.090
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 772.609 ; gain = 516.688
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
 INFO: [Synth 8-5546] ROM "hctr_639" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "hctr_rs" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "vctr_ce" won't be mapped to RAM because it is too sparse
@@ -292,10 +314,10 @@ INFO: [Synth 8-5544] ROM "chry_011" won't be mapped to Block RAM because address
 INFO: [Synth 8-5546] ROM "vctr_479" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "scrx_079" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5544] ROM "losr_ld" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element hw_cursor.counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:289]
+WARNING: [Synth 8-6014] Unused sequential element hw_cursor.counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:289]
 INFO: [Synth 8-5546] ROM "clear_text_ram_reg" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "cur_x" won't be mapped to RAM because it is too sparse
-WARNING: [Synth 8-6014] Unused sequential element text_ram_counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:90]
+WARNING: [Synth 8-6014] Unused sequential element text_ram_counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:90]
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ps2interface'
 INFO: [Synth 8-5546] ROM "reset_bit_count" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "busy" won't be mapped to RAM because it is too sparse
@@ -318,34 +340,42 @@ INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address si
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:367]
-WARNING: [Synth 8-6014] Unused sequential element data_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:391]
-WARNING: [Synth 8-6014] Unused sequential element delay_100us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:702]
-WARNING: [Synth 8-6014] Unused sequential element delay_20us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:726]
-WARNING: [Synth 8-6014] Unused sequential element delay_63clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:750]
-WARNING: [Synth 8-6014] Unused sequential element bit_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:489]
+WARNING: [Synth 8-6014] Unused sequential element clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:367]
+WARNING: [Synth 8-6014] Unused sequential element data_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:391]
+WARNING: [Synth 8-6014] Unused sequential element delay_100us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:702]
+WARNING: [Synth 8-6014] Unused sequential element delay_20us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:726]
+WARNING: [Synth 8-6014] Unused sequential element delay_63clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:750]
+WARNING: [Synth 8-6014] Unused sequential element bit_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:489]
 INFO: [Synth 8-5546] ROM "key_up" won't be mapped to RAM because it is too sparse
-WARNING: [Synth 8-6014] Unused sequential element ascii_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v:58]
-WARNING: [Synth 8-6014] Unused sequential element pt_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v:135]
-INFO: [Synth 8-4471] merging register 'temp0_reg[0][7:0]' into 'w_i_nk3_reg[0][7:0]' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-INFO: [Synth 8-4471] merging register 'temp0_reg[1][7:0]' into 'w_i_nk3_reg[1][7:0]' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-INFO: [Synth 8-4471] merging register 'temp0_reg[2][7:0]' into 'w_i_nk3_reg[2][7:0]' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-INFO: [Synth 8-4471] merging register 'temp0_reg[3][7:0]' into 'w_i_nk3_reg[3][7:0]' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-WARNING: [Synth 8-6014] Unused sequential element temp0_reg[0] was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-WARNING: [Synth 8-6014] Unused sequential element temp0_reg[1] was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-WARNING: [Synth 8-6014] Unused sequential element temp0_reg[2] was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
-WARNING: [Synth 8-6014] Unused sequential element temp0_reg[3] was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd:125]
+WARNING: [Synth 8-6014] Unused sequential element ascii_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kb2ascii.v:58]
+WARNING: [Synth 8-6014] Unused sequential element pt_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v:135]
+INFO: [Synth 8-4471] merging register 'temp0_reg[0][7:0]' into 'w_i_nk3_reg[0][7:0]' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+INFO: [Synth 8-4471] merging register 'temp0_reg[1][7:0]' into 'w_i_nk3_reg[1][7:0]' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+INFO: [Synth 8-4471] merging register 'temp0_reg[2][7:0]' into 'w_i_nk3_reg[2][7:0]' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+INFO: [Synth 8-4471] merging register 'temp0_reg[3][7:0]' into 'w_i_nk3_reg[3][7:0]' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+WARNING: [Synth 8-6014] Unused sequential element temp0_reg[0] was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+WARNING: [Synth 8-6014] Unused sequential element temp0_reg[1] was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+WARNING: [Synth 8-6014] Unused sequential element temp0_reg[2] was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
+WARNING: [Synth 8-6014] Unused sequential element temp0_reg[3] was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd:125]
 INFO: [Synth 8-5545] ROM "rcon" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
 INFO: [Synth 8-5545] ROM "rcon" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
 INFO: [Synth 8-5544] ROM "done_d1" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element round_cnt_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:373]
-WARNING: [Synth 8-6014] Unused sequential element ct_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v:75]
-WARNING: [Synth 8-6014] Unused sequential element cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v:107]
+WARNING: [Synth 8-6014] Unused sequential element round_cnt_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:378]
+WARNING: [Synth 8-6014] Unused sequential element ct_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ct_def.v:75]
+WARNING: [Synth 8-6014] Unused sequential element cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v:107]
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'async_transmitter'
 INFO: [Synth 8-5544] ROM "TxD_ready" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
 INFO: [Synth 8-5544] ROM "state_decode" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
-WARNING: [Synth 8-6014] Unused sequential element cntr_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:73]
-WARNING: [Synth 8-327] inferring latch for variable 'counters.ram_tmp_reg' [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:242]
+WARNING: [Synth 8-6014] Unused sequential element cntr_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:73]
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-327] inferring latch for variable 'counters.ram_tmp_reg' [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:242]
 ---------------------------------------------------------------------------------------------------
                    State |                     New Encoding |                Previous Encoding 
 ---------------------------------------------------------------------------------------------------
@@ -387,7 +417,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'async_transmitter'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 772.477 ; gain = 516.090
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 772.609 ; gain = 516.688
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -420,35 +450,40 @@ Detailed RTL Component Info :
 	              128 Bit    Registers := 2     
 	               17 Bit    Registers := 1     
 	               11 Bit    Registers := 1     
-	               10 Bit    Registers := 4     
+	               10 Bit    Registers := 5     
 	                8 Bit    Registers := 137   
 	                7 Bit    Registers := 1     
 	                6 Bit    Registers := 2     
 	                4 Bit    Registers := 9     
 	                3 Bit    Registers := 1     
-	                1 Bit    Registers := 50    
+	                1 Bit    Registers := 52    
 +---ROMs : 
 	                              ROMs := 1     
 +---Muxes : 
+	   2 Input    128 Bit        Muxes := 1     
 	   2 Input     12 Bit        Muxes := 2     
 	   2 Input     11 Bit        Muxes := 1     
-	   2 Input     10 Bit        Muxes := 2     
-	   2 Input      8 Bit        Muxes := 281   
+	   2 Input     10 Bit        Muxes := 3     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 282   
 	  12 Input      8 Bit        Muxes := 1     
-	   2 Input      7 Bit        Muxes := 1     
-	   2 Input      6 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 2     
+	   2 Input      6 Bit        Muxes := 2     
 	  36 Input      5 Bit        Muxes := 1     
-	   2 Input      4 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 3     
 	  13 Input      4 Bit        Muxes := 1     
 	  14 Input      4 Bit        Muxes := 1     
 	   4 Input      4 Bit        Muxes := 2     
 	   5 Input      4 Bit        Muxes := 1     
-	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
 	   2 Input      1 Bit        Muxes := 29    
 	   3 Input      1 Bit        Muxes := 2     
 	  17 Input      1 Bit        Muxes := 6     
 	  13 Input      1 Bit        Muxes := 1     
 	   4 Input      1 Bit        Muxes := 1     
+	  11 Input      1 Bit        Muxes := 2     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -461,11 +496,21 @@ Detailed RTL Component Info :
 +---XORs : 
 	   2 Input      8 Bit         XORs := 1     
 +---Registers : 
+	               10 Bit    Registers := 1     
 	                8 Bit    Registers := 1     
-	                1 Bit    Registers := 3     
+	                1 Bit    Registers := 4     
 +---Muxes : 
-	   2 Input      8 Bit        Muxes := 1     
+	   2 Input     10 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
 	   2 Input      1 Bit        Muxes := 2     
+	  11 Input      1 Bit        Muxes := 2     
 Module losr 
 Detailed RTL Component Info : 
 +---Registers : 
@@ -606,8 +651,9 @@ Detailed RTL Component Info :
 	              128 Bit    Registers := 1     
 	                8 Bit    Registers := 80    
 	                4 Bit    Registers := 1     
-	                1 Bit    Registers := 5     
+	                1 Bit    Registers := 6     
 +---Muxes : 
+	   2 Input    128 Bit        Muxes := 1     
 	   2 Input      8 Bit        Muxes := 240   
 	   2 Input      4 Bit        Muxes := 1     
 	   3 Input      1 Bit        Muxes := 1     
@@ -668,8 +714,8 @@ Finished Part Resource Summary
 ---------------------------------------------------------------------------------
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-6014] Unused sequential element round_cnt_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd:373]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/err_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:464]
+WARNING: [Synth 8-6014] Unused sequential element round_cnt_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd:378]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/err_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:464]
 INFO: [Synth 8-5546] ROM "u11/u5/scrx_079" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "u11/u5/hctr_639" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "u11/u5/vctr_479" won't be mapped to RAM because it is too sparse
@@ -678,24 +724,32 @@ INFO: [Synth 8-5546] ROM "u11/u5/vctr_rs" won't be mapped to RAM because it is t
 INFO: [Synth 8-5546] ROM "u11/u5/hctr_rs" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "u11/cur_x" won't be mapped to RAM because it is too sparse
 INFO: [Synth 8-5546] ROM "u2/kbass/key_up" won't be mapped to RAM because it is too sparse
-WARNING: [Synth 8-6014] Unused sequential element u2/kbass/ascii_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v:58]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_HCTR/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_VCTR/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_CHRY/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_SCRX/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_SCRY/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd:46]
-WARNING: [Synth 8-6014] Unused sequential element u11/u5/hw_cursor.counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd:289]
-WARNING: [Synth 8-6014] Unused sequential element u11/text_ram_counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v:90]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/data_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:391]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:367]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/bit_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:489]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_100us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:702]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_20us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:726]
-WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_63clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd:750]
-WARNING: [Synth 8-6014] Unused sequential element u4/pt_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v:135]
-WARNING: [Synth 8-6014] Unused sequential element u7/ct_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v:75]
-WARNING: [Synth 8-6014] Unused sequential element u9/cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v:107]
-WARNING: [Synth 8-6014] Unused sequential element u13/cntr_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v:73]
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "tro1_state" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-6014] Unused sequential element u2/kbass/ascii_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kb2ascii.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_HCTR/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_VCTR/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_CHRY/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_SCRX/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/counters.U_SCRY/c_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd:46]
+WARNING: [Synth 8-6014] Unused sequential element u11/u5/hw_cursor.counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd:289]
+WARNING: [Synth 8-6014] Unused sequential element u11/text_ram_counter_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v:90]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/data_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:391]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:367]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/bit_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:489]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_100us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:702]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_20us_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:726]
+WARNING: [Synth 8-6014] Unused sequential element u2/ps2inface/delay_63clk_count_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd:750]
+WARNING: [Synth 8-6014] Unused sequential element u4/pt_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v:135]
+WARNING: [Synth 8-6014] Unused sequential element u7/ct_sel_cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ct_def.v:75]
+WARNING: [Synth 8-6014] Unused sequential element u9/cntr_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v:107]
+WARNING: [Synth 8-6014] Unused sequential element u13/cntr_1_reg was removed.  [C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v:73]
 WARNING: [Synth 8-3917] design alphatop has port vgaRed[1] driven by constant 1
 WARNING: [Synth 8-3917] design alphatop has port vgaRed[0] driven by constant 1
 WARNING: [Synth 8-3917] design alphatop has port vgaGreen[1] driven by constant 1
@@ -905,7 +959,7 @@ WARNING: [Synth 8-3332] Sequential element (s3_buf_reg[0]_rep[1]) is unused and 
 WARNING: [Synth 8-3332] Sequential element (s3_buf_reg[0]_rep[0]) is unused and will be removed from module aes128_fast.
 INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 772.477 ; gain = 516.090
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 772.609 ; gain = 516.688
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -963,6 +1017,10 @@ ROM:
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
+|aes128_fast  | data               | 256x8         | LUT            | 
+|aes128_fast  | inv_data           | 256x8         | LUT            | 
+|aes128_fast  | data               | 256x8         | LUT            | 
+|aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
@@ -971,17 +1029,11 @@ ROM:
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
-|aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
-|aes128_fast  | inv_data           | 256x8         | LUT            | 
-|aes128_fast  | data               | 256x8         | LUT            | 
-|aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
-|aes128_fast  | data               | 256x8         | LUT            | 
-|aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
 |aes128_fast  | data               | 256x8         | LUT            | 
 |aes128_fast  | inv_data           | 256x8         | LUT            | 
@@ -1002,13 +1054,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 786.355 ; gain = 529.969
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 791.023 ; gain = 535.102
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 788.895 ; gain = 532.508
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 793.645 ; gain = 537.723
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1021,7 +1073,7 @@ Start Technology Mapping
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-4480] The timing for the instance u2/kbass/ascii_reg (implemented as a block RAM) might be sub-optimal as no optional output register could be merged into the block ram. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1065,7 +1117,7 @@ CRITICAL WARNING: [Synth 8-4442] BlackBox module \u11/u3  has unconnected pin di
 CRITICAL WARNING: [Synth 8-4442] BlackBox module \u11/u3  has unconnected pin dina[1]
 CRITICAL WARNING: [Synth 8-4442] BlackBox module \u11/u3  has unconnected pin dina[0]
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -1078,7 +1130,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1090,25 +1142,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -1137,16 +1189,16 @@ Report Cell Usage:
 |7     |CARRY4         |    31|
 |8     |CLKDLL         |     4|
 |9     |LUT1           |    25|
-|10    |LUT2           |   178|
-|11    |LUT3           |    54|
-|12    |LUT4           |   205|
-|13    |LUT5           |   312|
-|14    |LUT6           |  1127|
+|10    |LUT2           |   137|
+|11    |LUT3           |   182|
+|12    |LUT4           |   278|
+|13    |LUT5           |   252|
+|14    |LUT6           |  1030|
 |15    |MUXF7          |   337|
 |16    |MUXF8          |   160|
 |17    |RAMB18E1       |     1|
-|18    |FDCE           |  1208|
-|19    |FDPE           |     4|
+|18    |FDCE           |  1219|
+|19    |FDPE           |     5|
 |20    |FDRE           |   131|
 |21    |IBUF           |    13|
 |22    |IOBUF          |     2|
@@ -1157,37 +1209,37 @@ Report Instance Areas:
 +------+------------------------+---------------------+------+
 |      |Instance                |Module               |Cells |
 +------+------------------------+---------------------+------+
-|1     |top                     |                     |  3894|
+|1     |top                     |                     |  3909|
 |2     |  u0                    |clkDllCtrl0_glb      |     1|
 |3     |  u1                    |clkDllCtrl1          |     1|
 |4     |  u10                   |async_transmitter    |    52|
-|5     |  u11                   |video_ctrl           |   325|
+|5     |  u11                   |video_ctrl           |   321|
 |6     |    u1                  |clkDllCtrl0          |     1|
-|7     |    u5                  |vga80x40             |   205|
-|8     |      U_LOSR            |losr                 |     9|
+|7     |    u5                  |vga80x40             |   200|
+|8     |      U_LOSR            |losr                 |     8|
 |9     |      \counters.U_CHRX  |ctrm__parameterized3 |    16|
 |10    |      \counters.U_CHRY  |ctrm__parameterized5 |    14|
-|11    |      \counters.U_HCTR  |ctrm                 |    39|
-|12    |      \counters.U_SCRX  |ctrm__parameterized7 |    37|
-|13    |      \counters.U_SCRY  |ctrm__parameterized9 |    16|
-|14    |      \counters.U_VCTR  |ctrm__parameterized1 |    28|
+|11    |      \counters.U_HCTR  |ctrm                 |    35|
+|12    |      \counters.U_SCRX  |ctrm__parameterized7 |    36|
+|13    |      \counters.U_SCRY  |ctrm__parameterized9 |    15|
+|14    |      \counters.U_VCTR  |ctrm__parameterized1 |    30|
 |15    |  u13                   |sevseg               |    51|
 |16    |    u1                  |clkDllCtrl           |     1|
-|17    |  u2                    |kbtop                |   202|
-|18    |    kbass               |kb2ascii             |    17|
+|17    |  u2                    |kbtop                |   232|
+|18    |    kbass               |kb2ascii             |    47|
 |19    |    ps2inface           |ps2interface         |   185|
 |20    |  u4                    |pt_exp               |   300|
-|21    |  u6                    |aes128_fast          |  2624|
+|21    |  u6                    |aes128_fast          |  2598|
 |22    |    expand_key          |key_expander         |   625|
 |23    |  u7                    |ct_def               |   195|
 |24    |  u9                    |tx_ctrl              |    26|
 +------+------------------------+---------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 18 critical warnings and 192 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 819.258 ; gain = 237.035
-Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 819.258 ; gain = 562.871
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 825.656 ; gain = 243.574
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 825.656 ; gain = 569.734
 INFO: [Project 1-571] Translating synthesized netlist
 INFO: [Netlist 29-17] Analyzing 548 Unisim elements for replacement
 WARNING: [Netlist 29-365] DCM_ADV instance 'u0/CLKDLL_inst' has been transformed into an MMCM. Please check the output clock waveforms for correctness. If the output clocks are incorrect, modify your design to use the MMCME<#>_ADV native to the target architecture.
@@ -1207,10 +1259,10 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-290 Infos, 197 Warnings, 18 Critical Warnings and 0 Errors encountered.
+308 Infos, 197 Warnings, 18 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 819.258 ; gain = 574.367
-INFO: [Common 17-1381] The checkpoint 'C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1/alphatop.dcp' has been generated.
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:27 . Memory (MB): peak = 825.656 ; gain = 581.219
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1/alphatop.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file alphatop_utilization_synth.rpt -pb alphatop_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 819.258 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Mon Sep 14 16:50:58 2026...
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 825.656 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Sep 21 15:41:12 2026...

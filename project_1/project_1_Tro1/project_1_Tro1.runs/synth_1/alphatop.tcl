@@ -22,52 +22,52 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/wt [current_project]
-set_property parent.project_path C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.xpr [current_project]
+set_property webtalk.parent_dir C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.cache/wt [current_project]
+set_property parent.project_path C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property ip_output_repo c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.cache/ip [current_project]
+set_property ip_output_repo c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
-add_files C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/fontrom.coe
-add_files C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/logorom.coe
+add_files C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/imports/alpha_staging/fontrom.coe
+add_files C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/imports/alpha_staging/logorom.coe
 read_verilog -library xil_defaultlib {
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/async_transmitter.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ct_def.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kb2ascii.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/kbtop.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/led_graph.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/pt_exp.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/sevseg.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/tx_ctrl.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/video_ctrl.v
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/async_transmitter.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ct_def.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kb2ascii.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/kbtop.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/led_graph.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/pt_exp.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/sevseg.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/tx_ctrl.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/video_ctrl.v
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/alphatop.v
 }
 read_vhdl -library xil_defaultlib {
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/Ps2Inerface.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes_package.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/aes128_fast.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl0_glb.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/clkDllCtrl1.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/ctrm.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/key_expander.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/losr.vhd
-  C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/vga80x40.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/Ps2Inerface.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes_package.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/aes128_fast.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl0_glb.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/clkDllCtrl1.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/ctrm.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/key_expander.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/losr.vhd
+  C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/alpha_staging_Tro1/vga80x40.vhd
 }
-read_ip -quiet C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci
-set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xdc]
-set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fifo_buffer/fifo_buffer_ooc.xdc]
+read_ip -quiet C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xci
+set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/fifo_buffer/fifo_buffer.xdc]
+set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/fifo_buffer/fifo_buffer_ooc.xdc]
 
-read_ip -quiet C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom.xci
-set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/fontrom/fontrom_ooc.xdc]
+read_ip -quiet C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/fontrom/fontrom.xci
+set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/fontrom/fontrom_ooc.xdc]
 
-read_ip -quiet C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom.xci
-set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/logorom/logorom_ooc.xdc]
+read_ip -quiet C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/logorom/logorom.xci
+set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/logorom/logorom_ooc.xdc]
 
-read_ip -quiet C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram.xci
-set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.srcs/sources_1/ip/textram/textram_ooc.xdc]
+read_ip -quiet C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/textram/textram.xci
+set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/sources_1/ip/textram/textram_ooc.xdc]
 
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
@@ -77,8 +77,8 @@ set_property used_in_implementation false [get_files -all c:/Users/ma378458/EEE4
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc
-set_property used_in_implementation false [get_files C:/Users/ma378458/EEE4346C/project_1-alpha_demo/alpha_staging/alphatop.xdc]
+read_xdc C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc
+set_property used_in_implementation false [get_files C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.srcs/constrs_1/imports/alpha_staging/alphatop.xdc]
 
 
 synth_design -top alphatop -part xc7a35tcpg236-1
