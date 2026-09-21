@@ -1,7 +1,7 @@
 Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
-| Date         : Mon Sep 21 15:41:38 2026
+| Date         : Mon Sep 21 16:42:52 2026
 | Host         : CECS9NK92Z3 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file alphatop_utilization_placed.rpt -pb alphatop_utilization_placed.pb
 | Design       : alphatop
@@ -31,8 +31,8 @@ Table of Contents
 +----------------------------+------+-------+-----------+-------+
 |          Site Type         | Used | Fixed | Available | Util% |
 +----------------------------+------+-------+-----------+-------+
-| Slice LUTs                 | 1785 |     0 |     20800 |  8.58 |
-|   LUT as Logic             | 1783 |     0 |     20800 |  8.57 |
+| Slice LUTs                 | 1783 |     0 |     20800 |  8.57 |
+|   LUT as Logic             | 1781 |     0 |     20800 |  8.56 |
 |   LUT as Memory            |    2 |     0 |      9600 |  0.02 |
 |     LUT as Distributed RAM |    0 |     0 |           |       |
 |     LUT as Shift Register  |    2 |     0 |           |       |
@@ -69,12 +69,12 @@ Table of Contents
 +-------------------------------------------+------+-------+-----------+-------+
 |                 Site Type                 | Used | Fixed | Available | Util% |
 +-------------------------------------------+------+-------+-----------+-------+
-| Slice                                     |  608 |     0 |      8150 |  7.46 |
-|   SLICEL                                  |  395 |     0 |           |       |
-|   SLICEM                                  |  213 |     0 |           |       |
-| LUT as Logic                              | 1783 |     0 |     20800 |  8.57 |
+| Slice                                     |  606 |     0 |      8150 |  7.44 |
+|   SLICEL                                  |  398 |     0 |           |       |
+|   SLICEM                                  |  208 |     0 |           |       |
+| LUT as Logic                              | 1781 |     0 |     20800 |  8.56 |
 |   using O5 output only                    |    0 |       |           |       |
-|   using O6 output only                    | 1534 |       |           |       |
+|   using O6 output only                    | 1532 |       |           |       |
 |   using O5 and O6                         |  249 |       |           |       |
 | LUT as Memory                             |    2 |     0 |      9600 |  0.02 |
 |   LUT as Distributed RAM                  |    0 |     0 |           |       |
@@ -82,10 +82,10 @@ Table of Contents
 |     using O5 output only                  |    2 |       |           |       |
 |     using O6 output only                  |    0 |       |           |       |
 |     using O5 and O6                       |    0 |       |           |       |
-| LUT Flip Flop Pairs                       |  628 |     0 |     20800 |  3.02 |
-|   fully used LUT-FF pairs                 |  129 |       |           |       |
-|   LUT-FF pairs with one unused LUT output |  477 |       |           |       |
-|   LUT-FF pairs with one unused Flip Flop  |  469 |       |           |       |
+| LUT Flip Flop Pairs                       |  618 |     0 |     20800 |  2.97 |
+|   fully used LUT-FF pairs                 |  130 |       |           |       |
+|   LUT-FF pairs with one unused LUT output |  466 |       |           |       |
+|   LUT-FF pairs with one unused Flip Flop  |  455 |       |           |       |
 | Unique Control Sets                       |   61 |       |           |       |
 +-------------------------------------------+------+-------+-----------+-------+
 * Note: Review the Control Sets Report for more information regarding control sets.
@@ -184,13 +184,13 @@ Table of Contents
 |  Ref Name  | Used | Functional Category |
 +------------+------+---------------------+
 | FDCE       | 1219 |        Flop & Latch |
-| LUT6       | 1042 |                 LUT |
+| LUT6       | 1043 |                 LUT |
 | MUXF7      |  337 |               MuxFx |
-| LUT4       |  330 |                 LUT |
-| LUT5       |  262 |                 LUT |
+| LUT4       |  328 |                 LUT |
 | FDRE       |  261 |        Flop & Latch |
-| LUT3       |  194 |                 LUT |
-| LUT2       |  170 |                 LUT |
+| LUT5       |  259 |                 LUT |
+| LUT3       |  195 |                 LUT |
+| LUT2       |  171 |                 LUT |
 | MUXF8      |  160 |               MuxFx |
 | CARRY4     |   53 |          CarryLogic |
 | LUT1       |   34 |                 LUT |

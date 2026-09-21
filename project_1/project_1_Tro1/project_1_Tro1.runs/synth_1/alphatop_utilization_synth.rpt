@@ -1,7 +1,7 @@
 Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
-| Date         : Mon Sep 21 15:41:12 2026
+| Date         : Mon Sep 21 16:42:24 2026
 | Host         : CECS9NK92Z3 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file alphatop_utilization_synth.rpt -pb alphatop_utilization_synth.pb
 | Design       : alphatop
@@ -30,8 +30,8 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             | 1674 |     0 |     20800 |  8.05 |
-|   LUT as Logic          | 1674 |     0 |     20800 |  8.05 |
+| Slice LUTs*             | 1672 |     0 |     20800 |  8.04 |
+|   LUT as Logic          | 1672 |     0 |     20800 |  8.04 |
 |   LUT as Memory         |    0 |     0 |      9600 |  0.00 |
 | Slice Registers         | 1355 |     0 |     41600 |  3.26 |
 |   Register as Flip Flop | 1355 |     0 |     41600 |  3.26 |
@@ -151,13 +151,13 @@ Table of Contents
 |  Ref Name  | Used | Functional Category |
 +------------+------+---------------------+
 | FDCE       | 1219 |        Flop & Latch |
-| LUT6       | 1030 |                 LUT |
+| LUT6       | 1031 |                 LUT |
 | MUXF7      |  337 |               MuxFx |
-| LUT4       |  278 |                 LUT |
-| LUT5       |  252 |                 LUT |
-| LUT3       |  182 |                 LUT |
+| LUT4       |  276 |                 LUT |
+| LUT5       |  249 |                 LUT |
+| LUT3       |  183 |                 LUT |
 | MUXF8      |  160 |               MuxFx |
-| LUT2       |  137 |                 LUT |
+| LUT2       |  138 |                 LUT |
 | FDRE       |  131 |        Flop & Latch |
 | OBUF       |   31 |                  IO |
 | CARRY4     |   31 |          CarryLogic |

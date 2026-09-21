@@ -1,0 +1,5 @@
+Input: "test"
+Output: "03 46 f3 41 34 e4 85 55 64 08 2e a7 6b 84 83 2f 0d ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+
+Input: "Testicles"
+Output: "03 f8 79 15 bd f1 e5 c8 b8 4b b7 18 dd 34 d7 33 01 ff ff ff ff ff ff ff ff ff ff ff ff ff ff"

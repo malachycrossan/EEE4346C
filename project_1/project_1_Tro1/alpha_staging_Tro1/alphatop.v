@@ -213,7 +213,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		IDLE_CASE:begin
 			tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h4E && in_buf_empty)
+				if(kb_data == 8'h54 && in_buf_empty)
 					tro1_state <= L1_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -235,7 +235,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L2_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h77)
+				if(kb_data == 8'h73)
 					tro1_state <= L3_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -246,7 +246,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L3_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h20)
+				if(kb_data == 8'h74)
 					tro1_state <= L4_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -257,7 +257,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L4_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h48)
+				if(kb_data == 8'h69)
 					tro1_state <= L5_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -268,7 +268,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L5_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h61)
+				if(kb_data == 8'h63)
 					tro1_state <= L6_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -279,7 +279,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L6_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h76)
+				if(kb_data == 8'h6C)
 					tro1_state <= L7_STATE;
 				else
 					tro1_state <= IDLE_STATE;
@@ -301,7 +301,7 @@ always @(posedge CLK1_top or posedge RST_top) begin: fsm
 		L8_CASE: begin
 		tro1_trigger <= 1'b0;
 			if(kb_valid) begin
-				if(kb_data == 8'h6E)
+				if(kb_data == 8'h73)
 					tro1_state <= L9_STATE;
 				else
 					tro1_state <= IDLE_STATE;
