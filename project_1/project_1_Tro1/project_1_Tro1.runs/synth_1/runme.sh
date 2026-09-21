@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/ma378458/EEE4346C/project_1-alpha_demo/project_1-alpha_demo.runs/synth_1'
+HD_PWD='C:/Users/ma378458/EEE4346C/project_1/project_1_Tro1/project_1_Tro1.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

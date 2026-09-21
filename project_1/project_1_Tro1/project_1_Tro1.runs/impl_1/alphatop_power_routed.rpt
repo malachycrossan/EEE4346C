@@ -1,7 +1,7 @@
 Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
-| Date             : Mon Sep 14 16:51:39 2026
+| Date             : Mon Sep 21 15:41:51 2026
 | Host             : CECS9NK92Z3 running 64-bit major release  (build 9200)
 | Command          : report_power -file alphatop_power_routed.rpt -pb alphatop_power_summary_routed.pb -rpx alphatop_power_routed.rpx
 | Design           : alphatop
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+----------------------------------+
-| Total On-Chip Power (W)  | 78.603 (Junction temp exceeded!) |
+| Total On-Chip Power (W)  | 75.783 (Junction temp exceeded!) |
 | Design Power Budget (W)  | Unspecified*                     |
 | Power Budget Margin (W)  | NA                               |
-| Dynamic (W)              | 78.115                           |
+| Dynamic (W)              | 75.296                           |
 | Device Static (W)        | 0.488                            |
 | Effective TJA (C/W)      | 5.0                              |
 | Max Ambient (C)          | 0.0                              |
@@ -52,20 +52,20 @@ Table of Contents
 +-------------------------+-----------+----------+-----------+-----------------+
 | On-Chip                 | Power (W) | Used     | Available | Utilization (%) |
 +-------------------------+-----------+----------+-----------+-----------------+
-| Slice Logic             |    31.348 |     4173 |       --- |             --- |
-|   LUT as Logic          |    29.420 |     1839 |     20800 |            8.84 |
-|   F7/F8 Muxes           |     1.208 |      497 |     32600 |            1.52 |
-|   Register              |     0.559 |     1489 |     41600 |            3.58 |
+| Slice Logic             |    29.522 |     4188 |       --- |             --- |
+|   LUT as Logic          |    27.619 |     1783 |     20800 |            8.57 |
+|   F7/F8 Muxes           |     1.182 |      497 |     32600 |            1.52 |
+|   Register              |     0.562 |     1501 |     41600 |            3.61 |
 |   CARRY4                |     0.125 |       53 |      8150 |            0.65 |
 |   BUFG                  |     0.035 |        6 |        32 |           18.75 |
 |   Others                |     0.000 |       97 |       --- |             --- |
 |   LUT as Shift Register |     0.000 |        2 |      9600 |            0.02 |
-| Signals                 |    28.644 |     2610 |       --- |             --- |
+| Signals                 |    27.429 |     2509 |       --- |             --- |
 | Block RAM               |     0.392 |      4.5 |        50 |            9.00 |
 | MMCM                    |    11.082 |        4 |         5 |           80.00 |
-| I/O                     |     6.649 |       46 |       106 |           43.40 |
+| I/O                     |     6.869 |       46 |       106 |           43.40 |
 | Static Power            |     0.488 |          |           |                 |
-| Total                   |    78.603 |          |           |                 |
+| Total                   |    75.783 |          |           |                 |
 +-------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -75,11 +75,11 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
 +-----------+-------------+-----------+-------------+------------+
-| Vccint    |       1.000 |    60.849 |      60.506 |      0.343 |
-| Vccaux    |       1.800 |     6.693 |       6.639 |      0.053 |
+| Vccint    |       1.000 |    57.809 |      57.466 |      0.343 |
+| Vccaux    |       1.800 |     6.711 |       6.657 |      0.053 |
 | Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
-| Vcco18    |       1.800 |     3.128 |       3.127 |      0.001 |
+| Vcco18    |       1.800 |     3.232 |       3.231 |      0.001 |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
@@ -142,21 +142,21 @@ Table of Contents
 +----------------------------------------------------------------------------+-----------+
 | Name                                                                       | Power (W) |
 +----------------------------------------------------------------------------+-----------+
-| alphatop                                                                   |    78.115 |
+| alphatop                                                                   |    75.296 |
 |   PS2C_top_IOBUF_inst                                                      |     0.000 |
 |   PS2D_top_IOBUF_inst                                                      |     0.000 |
 |   u0                                                                       |     2.781 |
 |   u1                                                                       |     2.784 |
-|   u10                                                                      |     0.121 |
-|   u11                                                                      |     4.101 |
+|   u10                                                                      |     0.113 |
+|   u11                                                                      |     4.205 |
 |     u1                                                                     |     2.777 |
-|     u2                                                                     |     0.168 |
-|       U0                                                                   |     0.168 |
-|         inst_blk_mem_gen                                                   |     0.168 |
-|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.168 |
-|             valid.cstr                                                     |     0.168 |
-|               ramloop[0].ram.r                                             |     0.168 |
-|                 prim_init.ram                                              |     0.168 |
+|     u2                                                                     |     0.166 |
+|       U0                                                                   |     0.166 |
+|         inst_blk_mem_gen                                                   |     0.166 |
+|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.166 |
+|             valid.cstr                                                     |     0.166 |
+|               ramloop[0].ram.r                                             |     0.166 |
+|                 prim_init.ram                                              |     0.166 |
 |     u3                                                                     |     0.004 |
 |       U0                                                                   |     0.004 |
 |         inst_blk_mem_gen                                                   |     0.004 |
@@ -164,41 +164,41 @@ Table of Contents
 |             valid.cstr                                                     |     0.004 |
 |               ramloop[0].ram.r                                             |     0.004 |
 |                 prim_init.ram                                              |     0.004 |
-|     u4                                                                     |     0.277 |
-|       U0                                                                   |     0.277 |
-|         inst_blk_mem_gen                                                   |     0.277 |
-|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.277 |
-|             valid.cstr                                                     |     0.277 |
-|               ramloop[0].ram.r                                             |     0.277 |
-|                 prim_noinit.ram                                            |     0.277 |
-|     u5                                                                     |     0.608 |
-|       U_LOSR                                                               |     0.010 |
-|       counters.U_CHRX                                                      |     0.087 |
-|       counters.U_CHRY                                                      |     0.089 |
-|       counters.U_HCTR                                                      |     0.185 |
-|       counters.U_SCRX                                                      |     0.047 |
+|     u4                                                                     |     0.270 |
+|       U0                                                                   |     0.270 |
+|         inst_blk_mem_gen                                                   |     0.270 |
+|           gnbram.gnativebmg.native_blk_mem_gen                             |     0.270 |
+|             valid.cstr                                                     |     0.270 |
+|               ramloop[0].ram.r                                             |     0.270 |
+|                 prim_noinit.ram                                            |     0.270 |
+|     u5                                                                     |     0.711 |
+|       U_LOSR                                                               |     0.009 |
+|       counters.U_CHRX                                                      |     0.108 |
+|       counters.U_CHRY                                                      |     0.088 |
+|       counters.U_HCTR                                                      |     0.199 |
+|       counters.U_SCRX                                                      |     0.068 |
 |       counters.U_SCRY                                                      |    <0.001 |
 |       counters.U_VCTR                                                      |    <0.001 |
-|   u13                                                                      |     3.108 |
+|   u13                                                                      |     3.122 |
 |     u1                                                                     |     2.786 |
 |   u2                                                                       |     0.374 |
-|     kbass                                                                  |     0.006 |
-|     ps2inface                                                              |     0.367 |
-|   u3                                                                       |     0.160 |
-|     U0                                                                     |     0.160 |
-|       inst_fifo_gen                                                        |     0.160 |
-|         gconvfifo.rf                                                       |     0.160 |
-|           grf.rf                                                           |     0.160 |
+|     kbass                                                                  |     0.010 |
+|     ps2inface                                                              |     0.364 |
+|   u3                                                                       |     0.158 |
+|     U0                                                                     |     0.158 |
+|       inst_fifo_gen                                                        |     0.158 |
+|         gconvfifo.rf                                                       |     0.158 |
+|           grf.rf                                                           |     0.158 |
 |             gntv_or_sync_fifo.gl0.rd                                       |     0.111 |
-|               grss.gdc.dc                                                  |     0.068 |
-|                 gsym_dc.dc                                                 |     0.068 |
+|               grss.gdc.dc                                                  |     0.066 |
+|                 gsym_dc.dc                                                 |     0.066 |
 |               grss.rsts                                                    |     0.004 |
 |                 c1                                                         |    <0.001 |
 |                 c2                                                         |    <0.001 |
-|               rpntr                                                        |     0.038 |
+|               rpntr                                                        |     0.040 |
 |             gntv_or_sync_fifo.gl0.wr                                       |     0.020 |
 |               gwss.wsts                                                    |     0.002 |
-|                 c0                                                         |    <0.001 |
+|                 c0                                                         |     0.001 |
 |                 c1                                                         |    <0.001 |
 |               wpntr                                                        |     0.018 |
 |             gntv_or_sync_fifo.mem                                          |     0.020 |
@@ -207,40 +207,40 @@ Table of Contents
 |                   gnbram.gnativebmg.native_blk_mem_gen                     |     0.020 |
 |                     valid.cstr                                             |     0.020 |
 |                       ramloop[0].ram.r                                     |     0.020 |
-|                         prim_noinit.ram                                    |     0.020 |
-|             rstblk                                                         |     0.009 |
-|               ngwrdrst.grst.g7serrst.gsckt_wrst.xpm_cdc_sync_rst_inst_wrst |    <0.001 |
-|   u4                                                                       |     0.533 |
-|   u6                                                                       |    55.340 |
-|     expand_key                                                             |    12.586 |
-|   u7                                                                       |     1.488 |
-|   u8                                                                       |     0.441 |
-|     U0                                                                     |     0.441 |
-|       inst_fifo_gen                                                        |     0.441 |
-|         gconvfifo.rf                                                       |     0.441 |
-|           grf.rf                                                           |     0.441 |
-|             gntv_or_sync_fifo.gl0.rd                                       |     0.208 |
-|               grss.gdc.dc                                                  |     0.166 |
-|                 gsym_dc.dc                                                 |     0.166 |
-|               grss.rsts                                                    |     0.013 |
-|                 c1                                                         |     0.001 |
-|                 c2                                                         |    <0.001 |
-|               rpntr                                                        |     0.029 |
-|             gntv_or_sync_fifo.gl0.wr                                       |     0.170 |
-|               gwss.wsts                                                    |     0.007 |
-|                 c0                                                         |    <0.001 |
-|                 c1                                                         |    <0.001 |
-|               wpntr                                                        |     0.163 |
-|             gntv_or_sync_fifo.mem                                          |     0.056 |
-|               gbm.gbmg.gbmga.ngecc.bmg                                     |     0.056 |
-|                 inst_blk_mem_gen                                           |     0.056 |
-|                   gnbram.gnativebmg.native_blk_mem_gen                     |     0.056 |
-|                     valid.cstr                                             |     0.056 |
-|                       ramloop[0].ram.r                                     |     0.056 |
-|                         prim_noinit.ram                                    |     0.056 |
+|                         prim_noinit.ram                                    |     0.019 |
 |             rstblk                                                         |     0.008 |
 |               ngwrdrst.grst.g7serrst.gsckt_wrst.xpm_cdc_sync_rst_inst_wrst |    <0.001 |
-|   u9                                                                       |     0.012 |
+|   u4                                                                       |     0.598 |
+|   u6                                                                       |    52.140 |
+|     expand_key                                                             |    12.720 |
+|   u7                                                                       |     1.457 |
+|   u8                                                                       |     0.459 |
+|     U0                                                                     |     0.459 |
+|       inst_fifo_gen                                                        |     0.459 |
+|         gconvfifo.rf                                                       |     0.459 |
+|           grf.rf                                                           |     0.459 |
+|             gntv_or_sync_fifo.gl0.rd                                       |     0.207 |
+|               grss.gdc.dc                                                  |     0.164 |
+|                 gsym_dc.dc                                                 |     0.164 |
+|               grss.rsts                                                    |     0.011 |
+|                 c1                                                         |     0.001 |
+|                 c2                                                         |    <0.001 |
+|               rpntr                                                        |     0.032 |
+|             gntv_or_sync_fifo.gl0.wr                                       |     0.190 |
+|               gwss.wsts                                                    |     0.008 |
+|                 c0                                                         |     0.001 |
+|                 c1                                                         |    <0.001 |
+|               wpntr                                                        |     0.182 |
+|             gntv_or_sync_fifo.mem                                          |     0.055 |
+|               gbm.gbmg.gbmga.ngecc.bmg                                     |     0.055 |
+|                 inst_blk_mem_gen                                           |     0.055 |
+|                   gnbram.gnativebmg.native_blk_mem_gen                     |     0.055 |
+|                     valid.cstr                                             |     0.055 |
+|                       ramloop[0].ram.r                                     |     0.055 |
+|                         prim_noinit.ram                                    |     0.055 |
+|             rstblk                                                         |     0.007 |
+|               ngwrdrst.grst.g7serrst.gsckt_wrst.xpm_cdc_sync_rst_inst_wrst |    <0.001 |
+|   u9                                                                       |     0.011 |
 +----------------------------------------------------------------------------+-----------+
 
 
