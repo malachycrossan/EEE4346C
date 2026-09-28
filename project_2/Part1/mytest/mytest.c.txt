@@ -1,0 +1,17 @@
+#include<stdio.h> 
+
+int compare(int x, int y); 
+
+void main(){ 
+    int x = 4; 
+    int y = 8; 
+
+    printf("X is %d. Y is %d. The comparison results is: %d\n", x,y,compare(x,y)); 
+}
+
+//compares two integer numbers and returns y if it is at least 5 more than x
+//otherwise return -1
+int compare(int x, int y){ 
+    if (x + 5 <= y) return y;
+    return -1;
+}

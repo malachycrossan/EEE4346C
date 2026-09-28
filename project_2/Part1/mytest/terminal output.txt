@@ -1,0 +1,20 @@
+osboxes@osboxes:~/gem5$ gcc -static mytest.c -o mytestosboxes@osboxes:~/gem5$ ./build/X86/gem5.opt ./configs/example/se.py -c ./mytestgem5 Simulator System.  http://gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 compiled Sep 28 2026 15:52:48
+gem5 started Sep 28 2026 16:12:22
+gem5 executing on osboxes, pid 10193
+command line: ./build/X86/gem5.opt ./configs/example/se.py -c ./mytest
+
+Global frequency set at 1000000000000 ticks per second
+warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (512 Mbytes)
+0: system.remote_gdb.listener: listening for remote gdb #0 on port 7000
+**** REAL SIMULATION ****
+info: Entering event queue @ 0.  Starting simulation...
+warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/home/osboxes/gem5/mytest'
+info: Increasing stack size by one page.
+warn: ignoring syscall access(4938718, ...)
+X is 4. Y is 8. The comparison results is: -1
+Exiting @ tick 8438000 because target called exit()
+osboxes@osboxes:~/gem5$
