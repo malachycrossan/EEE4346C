@@ -1,0 +1,26 @@
+osboxes@osboxes:~/gem5$ ./build/X86_MESI_Two_Level/gem5.opt ./configs/example/fs.py --cpu-type=timing --kernel=x86_64-vmlinux-3.4.112.smp -n 4 --l1d_size=32kB --l1i_size=32kB --l1d_assoc=2 --l1i_assoc=2 --l2_size=256kB --l2_assoc=4 --ruby --garnet=flexible --restore-with-cpu=timing --script=./rcS_files/pp-serial-2g.rcS --checkpoint-dir=/home/osboxes/Downloads/4346C-system-file/checkpoints/4core_512M/ -r 1
+gem5 Simulator System.  http://gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 compiled Oct 12 2026 16:05:26
+gem5 started Oct 19 2026 15:39:35
+gem5 executing on osboxes, pid 2961
+command line: ./build/X86_MESI_Two_Level/gem5.opt ./configs/example/fs.py --cpu-type=timing --kernel=x86_64-vmlinux-3.4.112.smp -n 4 --l1d_size=32kB --l1i_size=32kB --l1d_assoc=2 --l1i_assoc=2 --l2_size=256kB --l2_assoc=4 --ruby --garnet=flexible --restore-with-cpu=timing --script=./rcS_files/pp-serial-2g.rcS --checkpoint-dir=/home/osboxes/Downloads/4346C-system-file/checkpoints/4core_512M/ -r 1
+
+Global frequency set at 1000000000000 ticks per second
+warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (512 Mbytes)
+info: kernel located at: /home/osboxes/Downloads/4346C-system-file/binaries/x86_64-vmlinux-3.4.112.smp
+Listening for com_1 connection on port 3456
+      0: rtc: Real-time clock set to Sun Jan  1 00:00:00 2012
+0: system.remote_gdb.listener: listening for remote gdb #0 on port 7000
+0: system.remote_gdb.listener: listening for remote gdb #1 on port 7001
+0: system.remote_gdb.listener: listening for remote gdb #2 on port 7002
+0: system.remote_gdb.listener: listening for remote gdb #3 on port 7003
+warn: Reading current count from inactive timer.
+**** REAL SIMULATION ****
+info: Entering event queue @ 4770457074000.  Starting simulation...
+warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+hack: Assuming logical destinations are 1 << id.
+warn: Don't know what interrupt to clear for console.
+warn: Tried to clear PCI interrupt 14
+Exiting @ tick 4856920739000 because m5_exit instruction encountered

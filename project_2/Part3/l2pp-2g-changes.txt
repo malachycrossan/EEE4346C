@@ -1,0 +1,88 @@
+__attribute__((always_inline)) void spy_kernel(){
+    rdtsc(&s2);
+    if (prime_or_probe){
+	    spy_dest += *eviction_set_even[0];
+	    spy_dest += *eviction_set_even[1];
+	    spy_dest += *eviction_set_even[2];
+	    spy_dest += *eviction_set_even[3];
+	    spy_dest += *eviction_set_even[4];
+	    spy_dest += *eviction_set_even[5];
+	    spy_dest += *eviction_set_even[6];
+	    spy_dest += *eviction_set_even[7];
+	    __asm__ __volatile__("lfence"); 
+    }else{
+	    spy_dest += *eviction_set_even[7];
+	    spy_dest += *eviction_set_even[6];
+	    spy_dest += *eviction_set_even[5];
+	    spy_dest += *eviction_set_even[4];
+	    spy_dest += *eviction_set_even[3];
+	    spy_dest += *eviction_set_even[2];
+	    spy_dest += *eviction_set_even[1];
+	    spy_dest += *eviction_set_even[0];
+        __asm__ __volatile__("lfence");
+    }
+    rdtsc(&e2);
+    timing[tm_index++] = e2-s2;
+
+    rdtsc(&s2);
+    if (prime_or_probe){
+	    spy_dest += *eviction_set_even[0];
+	    spy_dest += *eviction_set_even[1];
+	    spy_dest += *eviction_set_even[2];
+	    spy_dest += *eviction_set_even[3];
+	    spy_dest += *eviction_set_even[4];
+	    spy_dest += *eviction_set_even[5];
+	    spy_dest += *eviction_set_even[6];
+	    spy_dest += *eviction_set_even[7];
+	    __asm__ __volatile__("lfence"); 
+    }else{
+	    spy_dest += *eviction_set_even[7];
+	    spy_dest += *eviction_set_even[6];
+	    spy_dest += *eviction_set_even[5];
+	    spy_dest += *eviction_set_even[4];
+	    spy_dest += *eviction_set_even[3];
+	    spy_dest += *eviction_set_even[2];
+	    spy_dest += *eviction_set_even[1];
+	    spy_dest += *eviction_set_even[0];
+	    __asm__ __volatile__("lfence"); 
+    }
+    rdtsc(&e2);
+    timing_even[tm_index_even++] = e2-s2;
+
+    //iterate between PRIME and PROBE
+    prime_or_probe = !prime_or_probe;
+
+#if DEBUG
+    printf("S\n");
+#endif
+}
+__attribute__((always_inline)) void trojan_kernel(){
+    bitflip = !bitflip;
+    if(bitflip){
+        printf("trojan:transmit 1\n");
+        trojan_dest = *trojan_addr[0];
+        trojan_dest = *trojan_addr[1];
+        trojan_dest = *trojan_addr[2];
+        trojan_dest = *trojan_addr[3];
+        trojan_dest = *trojan_addr[4];
+        trojan_dest = *trojan_addr[5];
+        trojan_dest = *trojan_addr[6];
+        trojan_dest = *trojan_addr[7];
+        __asm__ __volatile__("lfence"); 
+    }else{
+        trojan_dest = *trojan_addr_even[0];
+        trojan_dest = *trojan_addr_even[1];
+        trojan_dest = *trojan_addr_even[2];
+        trojan_dest = *trojan_addr_even[3];
+        trojan_dest = *trojan_addr_even[4];
+        trojan_dest = *trojan_addr_even[5];
+        trojan_dest = *trojan_addr_even[6];
+        trojan_dest = *trojan_addr_even[7];
+        __asm__ __volatile__("lfence");
+        printf("trojan:transmit 0\n"); 
+    }
+
+#if DEBUG
+    printf("T\n");
+#endif
+}

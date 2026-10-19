@@ -1,0 +1,60 @@
+Loading new script...
+pfn: 0x1fb40
+pfn: 0x1fe40
+pfn: 0x1fe80
+pfn: 0x1fec0
+pfn: 0x1f600
+trojan_addr at 0x7f69c53bb010
+--->set affinity of trojan thread : 1
+--->set affinity of spy thread : 2
+--->set affinity of main thread : 0
+2214
+1548
+1019
+356
+1047
+992
+1078
+320
+991
+1020
+1029
+728
+1016
+1094
+1017
+1023
+1018
+327
+1022
+1093
+1016
+1052
+1015
+443
+1021
+394
+1084
+327
+1017
+324
+1022
+320
+1020
+327
+1017
+314
+1021
+320
+1018
+332
+1023
+394
+1017
+394
+1021
+320
+1029
+313
+1024
+3
