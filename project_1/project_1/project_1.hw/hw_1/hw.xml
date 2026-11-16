@@ -9,7 +9,7 @@
     <Object name="xc7a35t_0" gui_info="">
       <Properties Property="FULL_PROBES.FILE" value=""/>
       <Properties Property="PROBES.FILE" value=""/>
-      <Properties Property="PROGRAM.HW_BITSTREAM" value="C:/Users/ma378458/EEE4346C/project_4/bitfile-BASYS3/Design_A/Design_A_Trojan_1/1.bit"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="C:/Users/ma378458/EEE4346C/project_4/Part1/bitfile-BASYS3/Design_A/Design_A_Trojan_1/1.bit"/>
       <Properties Property="SLR.COUNT" value="C:/Users/ma378458/AppData/Roaming/Xilinx/Vivado/1"/>
     </Object>
   </ObjectList>
