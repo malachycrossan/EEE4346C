@@ -91,11 +91,11 @@ I wired the FPGA's Pmod connectors to GPIO pins on the ESP32 Development board. 
 
 #pagebreak()
 === Results
-#let results = csv("Part1/Scans/Golden.csv")
+#let results = csv("Part1/Scans/Results.csv")
 #grid(
 columns: results.first().len(),
 gutter: 1em,
-..results.flatten()
+..results.flatten().slice(1,2)
 )
 == Part 2
 === Objective
