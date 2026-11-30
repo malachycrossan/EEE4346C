@@ -2,10 +2,23 @@
 == Overview
 // My plan was to plot the way ownership and try to visually detect strange behavior
 // Plotted initially and noticed gap so chose to use sample index as time
+My plan was to plot the way ownership and try to visually detect strange behavior. I plotted the number of ways owned by each core over time. I noticed that there were gaps in the time axis, so I decided to use the sample index as a proxy for time instead. This allowed me to see the patterns more clearly.
+
 // Explain what prime+probe would look like
+The pattern that I was looking for was a prime+probe attack, which would manifest as a sudden increase in the number of ways owned by one core, followed by a regular pattern of transfers between two cores. As opposed to the psuedo-random behavior that would be expected in a benign scenario.
+
 == Analysis
 === Parse Trace File
 // python excerpt
+#figure(
+  raw(
+    read("analysis.py")
+    .split("\n")
+    .slice(0,10)
+    .join("\n")
+  ),
+  caption: []
+)
 // pandas dataframe
 #raw(read("fig-dataframe.txt"))
 === Trace A

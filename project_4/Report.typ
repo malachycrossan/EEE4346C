@@ -22,11 +22,12 @@
 #pagebreak()
 ]
 
-#set text(font: "Liberation Sans", size: 10pt)
+#set text(font: "Liberation Sans", size: 14pt)
 #set par(justify: false)
 #show raw.where(lang: "verilog"): it => rect(text(size: 6.5pt, it), width: 100%, radius: .5em, inset: 1em, fill: luma(97%))
-#show raw.where(lang: "python"): it => rect(text(size: 7pt, it), width: 100%, radius: .5em, inset: 1em, fill: luma(97%))
-#show raw.where(lang: "text"): it => rect(text(size: 7pt, it), width: 100%, radius: .5em, inset: 1em, fill: luma(97%))
+#show raw.where(lang: "python"): it => rect(text(size: 10pt, it), width: 100%, radius: .5em, inset: 1em, fill: luma(97%))
+#show raw.where(lang: "text"): it => rect(text(size: 10pt, it), width: 100%, radius: .5em, inset: 1em, fill: luma(97%))
+#show figure: set align(left)
 #set math.equation(numbering: "Eq 1")
 #set figure(kind: image)
 #set heading(numbering: "1.1")
@@ -46,18 +47,16 @@
 #let description = ""
 // #set document(author: author, title: title, description: description)
 
+#counter(heading).update(4) // because this is project 4
+
 #coverpage(
   title: title,
   author,
   class,
-  due_date: datetime(year: 2026, month: 11, day: 27),
+  due_date: datetime(year: 2026, month: 11, day: 29),
   last_modified: datetime.today(),
 )
-= Lab 1
-= Lab 2
-= Lab 3
-= Lab 4
-== Part 1
+== Part 1 Hardware Trojan Detection in FPGA bit files
 === Objective
 The objective of this part is to identify the bitfiles that have been infected. An infected bitfile will either produce an incorrect output, increase power consumption or have a longer delay.
 
@@ -74,14 +73,15 @@ The objective of this part is to identify the bitfiles that have been infected. 
 
 #pagebreak()
 === Method 1
-To test the accuracy of the outputs I first attempted to input all 256 8-bit combinations into the FPGA and compare them to the expected results. I used a python script to generate the expected results but actually scanning through all combinations on the FPGA Board took too long.
+To test the accuracy of the outputs, I first attempted to input all 256 8-bit combinations into the FPGA and compare them to the expected results. I used a python script to generate the expected results based on the description of the intended circuit. Scanning through all combinations on the FPGA Board took too long.
 
 #pagebreak()
 === Method 2
 #columns(2)[
 I pivoted to automating the process using an ESP32 Development board. The setup is shown in @ESP32-setup.
 
-I wired the FPGA's Pmod connectors to GPIO pins on the ESP32 Development board. I then utilized AI to write a simple program that steps through all possible input combinations and records the results to a CSV. After configuring and troubleshooting that program to match my setup, I ran the scan for each bitfile. A demonstration video is available at this link: https://photos.app.goo.gl/Y2fDVBaT3TNCTASV7
+I wired the FPGA's Pmod connectors to GPIO pins on the ESP32 Development board. I then utilized AI to write a simple program that steps through all possible input combinations and records the results to a CSV. After configuring and troubleshooting that program to match my setup, I ran the scan for each bitfile. A demonstration video is available at this link:\ #link("https://photos.app.goo.gl/Y2fDVBaT3TNCTASV7")
+
 #colbreak()
 #figure(
   image("Part1/ESP32-setup.jpg", height: 100%),
@@ -92,10 +92,137 @@ I wired the FPGA's Pmod connectors to GPIO pins on the ESP32 Development board. 
 #pagebreak()
 === Results
 #let results = csv("Part1/Scans/Results.csv")
+#let results_columns = results.first().len()
+#let results_rows = results.len()
+
+#[
+#set text(size: 9pt)
 #grid(
-columns: results.first().len(),
-gutter: 1em,
-..results.flatten().slice(1,2)
+  columns: results_columns,
+  gutter: 1em,
+  ..results.slice(0,8).flatten(),
+  grid.cell(colspan: results_columns, align(center, text(size: 20pt, sym.dots))),
+  ..results.slice(results_rows - 8).flatten(),
 )
-== Part 2
-=== Objective
+]
+
+==== Input = 0x05
+When the input is 0x05 (0b00000101) which corresponds to SW0 and SW2 being set high, the expected output is 0x2D but the output from all the infected files differed from this. Infected files from A1 produced 0x25 (0b00100101) and infected files the rest produced 0x3D (0b00111101)
+
+== Part 2 Hardware Information Leakage Detection
+=== Overview
+// My plan was to plot the way ownership and try to visually detect strange behavior
+// Plotted initially and noticed gap so chose to use sample index as time
+My plan was to plot the way ownership and try to visually detect strange behavior. I plotted the number of ways owned by each core over time. I noticed that there were gaps in the time axis, so I decided to use the sample index as a proxy for time instead. This allowed me to see the patterns more clearly.
+
+// Explain what prime+probe would look like
+The pattern that I was looking for was a prime+probe attack, which would manifest as a sudden increase in the number of ways owned by one core, followed by a regular pattern of transfers between two cores. As opposed to the psuedo-random behavior that would be expected in a benign scenario.
+
+#pagebreak()
+=== Analysis
+==== Parse Trace File
+#columns(2)[
+// python excerpt
+#figure(
+  raw(lang: "python",
+    read("Part2/analysis.py")
+    .split("\n")
+    .slice(0,10)
+    .join("\n")
+  ),
+  caption: [Lines 1-11 of analysis.py]
+)
+#colbreak()
+
+// pandas dataframe
+#figure(
+  raw(read("Part2/fig-dataframe.txt")),
+  caption: [Pandas dataframe of the trace file]
+)
+]
+
+==== Trace A
+===== Initial visualization
+#figure(
+  image("Part2/TraceA_ways_owned.png"),
+  caption: [Initial visualization of ways owned by each core]
+)
+
+Upon initial inspection I see two attack periods. The first one is from around sample 1000 to 1400 and the second one is from around sample 1500 to 2000. There is some sort of pause in the middle where core 1 owns many of the ways.
+
+===== Confirmation
+//plot of attack
+#figure(
+  image("Part2/TraceA_ways_owned_snippet.png"),
+  caption: [Zoomed in view of ways owned per core at the beginning of the first attack period]
+)
+I have identified the first attack as a prime+probe attack. core1 owns all of the ways at the beginning of the attack and then core2 takes ownership every couple of samples. This is consistent with the expected behavior of a prime+probe attack.
+
+#pagebreak()
+===== Further inspection
+I read tracefiles directly to define bounds to different attack periods.
+```
+attack0: 1001-1433 tro=c1 spy=c2
+pause:   1434-1496 tro=none spy=none
+attack1: 1497-2000 tro=c1 spy=c2
+```
+
+#pagebreak()
+==== Trace B
+===== Initial visualization
+#figure(
+  image("Part2/TraceB_ways_owned.png"),
+  caption: [Initial visualization of ways owned by each core]
+)
+I found no evidence of an attack in Trace B. The behavior is consistent with benign behavior, as the ownership of ways is pseudo-random and there are no periods where one core owns all of the ways.
+#pagebreak()
+=== Results
+==== Attack periods for both Traces
+
+```
+Trace A:
+  benign:  0-1000 tro=none spy=none
+  attack0: 1001-1433 tro=c1 spy=c2
+  pause:   1434-1496 tro=none spy=none
+  attack1: 1497-2000 tro=c1 spy=c2
+
+Trace B:
+  benign:  0-2000 tro=none spy=none
+```
+
+#pagebreak()
+==== Cumulative bits transferred
+#columns(2)[
+// code snippet used to count bits transfered
+#figure(caption: [Code snippet used to count bits transfered],)[
+```python
+# check for transfered bits:
+# trojan (0 -> 1) and spy (8 -> 7) in the same step
+TROJAN = "core1"
+SPY = "core2"
+bit_sent = (
+    (df[TROJAN].shift() == 0) & (df[TROJAN] == 1)
+    & (df[SPY].shift() == 8) & (df[SPY] == 7)
+)
+
+# running count of total bits
+df["total_bits"] = bit_sent.cumsum()
+```
+]
+#colbreak()
+#figure(
+  raw(lang: "text", read("Part2/fig-total_bits.txt")),
+  caption: [Dataframe with running count of total bits transfered in last column],
+)
+]
+
+// plots of bits transfered over time
+#figure(
+  image("Part2/TraceA_cumulative_bits_transferred.png"),
+  caption: [Cumulative bits transfered over time for Trace A]
+)
+#figure(
+  image("Part2/TraceB_cumulative_bits_transferred.png"),
+  caption: [Cumulative bits transfered over time for Trace B]
+)
+
