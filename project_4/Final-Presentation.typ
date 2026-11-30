@@ -43,7 +43,7 @@
   "Malachy Crossan",
   )
 #let class = "EEL4346C: Hardware Security and Trusted Circuit Design"
-#let title = "Project 4: Detection of the Studied Hardware-based Attacks"
+#let title = "Final Presentation"
 #let description = ""
 // #set document(author: author, title: title, description: description)
 
@@ -51,12 +51,10 @@
   title: title,
   author,
   class,
-  due_date: datetime(year: 2026, month: 11, day: 27),
+  due_date: datetime(year: 2026, month: 11, day: 30),
   last_modified: datetime.today(),
 )
-// ---------------------------------------------------------------------------
-// Outline
-// ---------------------------------------------------------------------------
+
 #[
 #text(size: 24pt, weight: "bold")[Outline]
 #v(1em)
@@ -74,7 +72,7 @@
 *Goal:* build, understand, and attack an AES-128 crypto-system implemented on a Basys-3 FPGA.
 
 Tools used:
-- Digilent Basys-3 (Artix-7 `xc7a35t`), PS/2 keyboard, VGA monitor
+- Digilent Basys-3 (Artix-7 `xc7a35t`), VGA monitor
 - Xilinx Vivado, VS Code, Open Serial Port Monitor
 
 #colbreak()
@@ -93,7 +91,7 @@ Tools used:
   inset: 5pt,
   table.header([*Trojan*], [*Trigger*], [*Payload*]),
   [Trojan 1], [Plaintext starts with "New Haven"], [AES key replaces the first ciphertext block],
-  [Trojan 2], [F12 key], [Keyboard locks until the board is reprogrammed (low power)],
+  [Trojan 2], [F12 key], [Keyboard locks until the board is reprogrammed],
   [Trojan 3], [Plaintext contains "Moscow"], [Rewrites "Moscow" to "Boston" before encryption],
   [My Trojan], [Chosen trigger phrase], [Leaks the full AES key over UART],
 )
@@ -355,4 +353,3 @@ df["total_bits"] = bit_sent.cumsum()
   image("Part2/TraceB_cumulative_bits_transferred.png"),
   caption: [Cumulative bits transfered over time for Trace B]
 )
-
